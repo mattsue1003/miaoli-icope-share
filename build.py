@@ -32,10 +32,12 @@ ORDER = [
  ('N', '衛教 ICOPE 衛教單張資料庫', None),
  ('K', '實作② Chrome 問問 Gemini', '衛教 Chrome 問問 Gemini 讀手冊'),
  ('K', '實作② Gemini 筆記本', '衛教 Gemini 筆記本'),
+ ('N', '衛教 降低 AI 感：先找參考圖', None),
  ('K', '方法：參考別人的 UI 風格', '衛教 方法：參考別人的風格'),
  ('K', '實作③ ChatGPT 參考風格做衛教圖', '衛教 ChatGPT 參考風格做衛教單張'),
  ('K', '實作③ Canva 魔法圖層改字改圖', '衛教 Canva 魔法圖層改字改圖'),
  ('K', '實作③ 免費版：Gemini 建立圖像', '衛教 免費版：Gemini 建立圖像'),
+ ('K', '實作④ 參考設計做網頁型簡報', '衛教 參考設計做簡報'),
  ('N', '衛教 單張交出去前的檢查', None),
  # 三、轉介
  ('N', '轉介：三個卡點，三個做法', None),
@@ -48,7 +50,8 @@ ORDER = [
  ('N', '資源連結：社區處方箋', None),
  ('N', '資源連結 六力對應的醫療與非醫療資源', None),
  ('N', '資源連結 請 AI 整理在地資源', None),
- ('K', '實作⑧ OpenCode 代理人蒐集資料', '資源連結 進階：AI 代理人蒐集資料'),
+ ('N', '資源連結 AI 代理人：四家怎麼選', None),
+ ('N', '資源連結 什麼情況交給 AI 代理人', None),
  # 收尾
  ('N', '整合：收案到資源連結一條線', None),
  ('N', '提示詞庫', None),
@@ -58,6 +61,7 @@ ORDER = [
 
 REPL = [  # 沿用頁面的文字調整
  ('實作①　用說的', '收案　用說的'),
+ ('實作④　做網頁型簡報', '衛教　參考設計做簡報'), ('實作④', '衛教'), ('再用實作⑦放上 GitHub Pages。今天這份簡報就是這樣做出來的。', '再放上 GitHub Pages 變成網址。今天這份簡報就是這樣做出來的。'),
  ('實作①', '收案'), ('實作②', '衛教'), ('實作③', '衛教'), ('實作⑧', '資源連結'),
  ('參考風格做衛教圖、描述性統計＋Word 報告', '參考風格做衛教單張、整理在地資源'),
  ('讀 WHO 手冊、衛教圖、網頁型簡報、六力小問答', '語音輸入、讀手冊、任務模式建轉介資源表'),
@@ -74,6 +78,8 @@ for src, title, new in ORDER:
     if title not in pool:
         raise SystemExit(f'找不到頁面：{src} {title}')
     h = pool[title]
+    if new:
+        h = h.replace(f'data-title="{title}"', f'data-title="{new}"', 1)
     if src == 'K':
         for a, b in REPL:
             h = h.replace(a, b)
@@ -95,7 +101,7 @@ head = K[:K.index('<!-- 1 封面 -->')]
 tail = K[K.index('</div></main>'):]
 head = head.replace('<title>基隆 ICOPE × AI 工作坊</title>', '<title>苗栗 ICOPE × AI</title>')
 head = head.replace('基隆 ICOPE 培力實務工作坊', '苗栗縣衛生局 ICOPE 分享交流會')
-head = head.replace('</title>', '</title>\n<meta name="claude:search" content="苗栗縣衛生局 ICOPE 分享交流會的網頁型簡報，共 36 頁。內容分收案、衛教、轉介、資源連結四段，示範語音輸入、AI 製作衛教單張、Gemini 任務建立轉介資源表、動機式晤談與撥電話 QR code。白底粗黑字，逐頁翻頁或捲動閱讀，含步驟截圖與可複製的提示詞。">', 1)
+head = head.replace('</title>', '</title>\n<meta name="claude:search" content="苗栗縣衛生局 ICOPE 分享交流會的網頁型簡報，共 39 頁。內容分收案、衛教、轉介、資源連結四段，示範語音輸入、AI 製作衛教單張、Gemini 任務建立轉介資源表、動機式晤談與撥電話 QR code。白底粗黑字，逐頁翻頁或捲動閱讀，含步驟截圖與可複製的提示詞。">', 1)
 head = head.replace('</style>', CSS + '\n</style>', 1)
 tail = tail.replace('icopeai-', 'miaoliicope-')
 out = head + body + '\n\n' + tail

@@ -56,6 +56,8 @@
 .cover h1.mi{font-size:68px}
 .steps li p a{color:var(--blue)}
 @media (min-width:901px){
+  .four.agents h3{font-size:30px}.four.agents .q{font-size:16.5px;color:var(--ink)}.four.agents .do{font-size:18px}
+  .bigtbl.agt table{font-size:20px}.bigtbl.agt td{padding:13px 14px}.bigtbl.agt th:nth-child(3),.bigtbl.agt td:nth-child(3){background:color-mix(in srgb,var(--sky) 12%,var(--paper));font-weight:700}
   .slide>.cols.pgrid>.prompt{justify-content:flex-start;gap:8px;font-size:18px;line-height:1.7}
   .check.tight label{padding:7px 16px;font-size:17px;line-height:1.4}.check.tight small{font-size:13.5px}
   .bigtbl table{font-size:19.5px}.bigtbl td{padding:10px 14px}.slide>.cols.pgrid.six>.prompt{font-size:16px;line-height:1.6}
