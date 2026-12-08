@@ -13,6 +13,8 @@ SEC = re.compile(r'<section class="slide([^"]*)" data-title="([^"]+)">(.*?)</sec
 
 # 頁面上只有文字、沒有超連結的網址，列印版補上 QR
 EXTRA = {
+ '官方手冊 交給 AI 的三種做法': [('國健署工作手冊', 'https://health99.hpa.gov.tw/health99en/HE/D/12/8715'), ('NotebookLM', 'https://notebooklm.google.com'), ('Gemini', 'https://gemini.google.com'), ('ChatGPT', 'https://chatgpt.com')],
+ '資源連結 知識資料夾：手冊加說明檔': [('國健署工作手冊', 'https://health99.hpa.gov.tw/health99en/HE/D/12/8715')],
  'Gemini、ChatGPT、Claude 怎麼選': [('ChatGPT', 'https://chatgpt.com'), ('Gemini', 'https://gemini.google.com'), ('Claude', 'https://claude.ai')],
  '三不原則與去識別化': [('去識別化工作台', 'https://mattsue1003.github.io/ltc-deid-workbench/')],
  '收案 語音輸入：Typeless': [('Typeless', 'https://www.typeless.com/?via=a98a08')],
@@ -31,6 +33,7 @@ EXTRA = {
 HAS_QR = {
  'img/qr-leaflets.svg': 'https://icope-leaflets-tw-2026.tedandet.chatgpt.site',
  'img/qr-mi.svg': 'https://mattsue1003.github.io/motivational-interviewing/',
+ 'img/qr-handbook.svg': 'https://health99.hpa.gov.tw/health99en/HE/D/12/8715',
  'img/qr-qrtool.svg': 'https://mattsue1003.github.io/qr-toolbox/',
 }
 

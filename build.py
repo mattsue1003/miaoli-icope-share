@@ -20,6 +20,8 @@ ORDER = [
  ('K', 'AI 能做什麼、不能信什麼', None),
  ('K', 'Gemini、ChatGPT、Claude 怎麼選', None),
  ('K', '三不原則與去識別化', None),
+ ('N', '官方手冊：國健署 ICOPE 工作手冊', None),
+ ('N', '官方手冊 交給 AI 的三種做法', None),
  # 一、收案
  ('N', '收案：把打字的時間還給長輩', None),
  ('K', '實作① 語音輸入', '收案 語音輸入：Typeless'),
@@ -52,6 +54,7 @@ ORDER = [
  ('N', '資源連結 請 AI 整理在地資源', None),
  ('N', '資源連結 AI 代理人：四家怎麼選', None),
  ('N', '資源連結 什麼情況交給 AI 代理人', None),
+ ('N', '資源連結 知識資料夾：手冊加說明檔', None),
  # 收尾
  ('N', '整合：收案到資源連結一條線', None),
  ('N', '提示詞庫', None),
@@ -101,7 +104,7 @@ head = K[:K.index('<!-- 1 封面 -->')]
 tail = K[K.index('</div></main>'):]
 head = head.replace('<title>基隆 ICOPE × AI 工作坊</title>', '<title>苗栗 ICOPE × AI</title>')
 head = head.replace('基隆 ICOPE 培力實務工作坊', '苗栗縣衛生局 ICOPE 分享交流會')
-head = head.replace('</title>', '</title>\n<meta name="claude:search" content="苗栗縣衛生局 ICOPE 分享交流會的網頁型簡報，共 39 頁。內容分收案、衛教、轉介、資源連結四段，示範語音輸入、AI 製作衛教單張、Gemini 任務建立轉介資源表、動機式晤談與撥電話 QR code。白底粗黑字，逐頁翻頁或捲動閱讀，含步驟截圖與可複製的提示詞。">', 1)
+head = head.replace('</title>', '</title>\n<meta name="claude:search" content="苗栗縣衛生局 ICOPE 分享交流會的網頁型簡報，共 42 頁。內容分收案、衛教、轉介、資源連結四段，示範語音輸入、AI 製作衛教單張、Gemini 任務建立轉介資源表、動機式晤談與撥電話 QR code，並說明如何把國健署工作手冊交給 AI。白底粗黑字，逐頁翻頁或捲動閱讀，含步驟截圖與可複製的提示詞。">', 1)
 head = head.replace('</style>', CSS + '\n</style>', 1)
 tail = tail.replace('icopeai-', 'miaoliicope-')
 out = head + body + '\n\n' + tail
