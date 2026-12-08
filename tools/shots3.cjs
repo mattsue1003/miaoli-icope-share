@@ -1,0 +1,10 @@
+const puppeteer=require('/Users/matt/Claude/影片/功能性訓練/node_modules/puppeteer-core');
+const W=ms=>new Promise(r=>setTimeout(r,ms));
+(async()=>{const b=await puppeteer.launch({executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',headless:'new',args:['--hide-scrollbars']});
+const p=await b.newPage();await p.setViewport({width:1280,height:800,deviceScaleFactor:1.5});
+await p.goto('https://icope-leaflets-tw-2026.tedandet.chatgpt.site/',{waitUntil:'networkidle2',timeout:60000});
+await p.evaluate(()=>{[...document.querySelectorAll('button')].find(x=>/^轉介指引/.test(x.innerText)).click()});await W(1200);
+await p.evaluate(()=>{const e=document.querySelector('#library');window.scrollTo({top:e.getBoundingClientRect().top+scrollY-60,behavior:'instant'})});await W(2500);
+await p.screenshot({path:'img/lf03_referral.jpg',type:'jpeg',quality:82});
+await p.evaluate(()=>{[...document.querySelectorAll('button')].find(x=>/放大觀看/.test(x.innerText)).click()});await W(6000);
+await p.screenshot({path:'img/lf04_zoom.jpg',type:'jpeg',quality:82});await b.close()})();

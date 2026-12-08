@@ -1,0 +1,70 @@
+
+/* ── 苗栗場次新增版型 ── */
+.part{justify-content:center;gap:20px}
+.part .no{font-family:var(--f-display);font-weight:900;font-size:120px;line-height:1;color:var(--c)}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;flex:1;min-height:0;max-height:520px}
+.four a,.four>div{display:flex;flex-direction:column;justify-content:space-between;gap:14px;padding:22px 22px 20px;border:1px solid var(--line);border-top:8px solid var(--c);border-radius:12px;background:var(--paper);text-decoration:none;color:var(--ink);box-shadow:0 6px 20px rgba(60,50,30,.07)}
+.four a:hover{border-color:var(--c)}
+.four .k{font-family:var(--f-display);font-weight:900;font-size:13px;letter-spacing:.14em;color:var(--muted)}
+.four h3{font-size:34px;line-height:1.15}
+.four .q{font-size:17px;color:var(--muted);line-height:1.55}
+.four .do{font-size:19px;font-weight:900;line-height:1.5}
+.four .do small{display:block;font-size:14.5px;font-weight:500;color:var(--muted);margin-top:4px;line-height:1.5}
+.four em{font-style:normal;font-family:var(--f-display);font-weight:800;font-size:14px;color:var(--c)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;flex:1;min-height:0;max-height:560px}
+.three>div{display:flex;flex-direction:column;justify-content:space-between;gap:16px;padding:26px 26px 24px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.three .stuck{font-size:25px;font-weight:900;line-height:1.35}
+.three .stuck small{display:block;font-family:var(--f-display);font-size:13px;letter-spacing:.14em;color:var(--muted);margin-bottom:8px}
+.three .arrow{font-family:var(--f-display);font-weight:900;font-size:30px;color:var(--c);line-height:1}
+.three .fix{background:color-mix(in srgb,var(--c) 12%,var(--paper));border-radius:10px;padding:16px 18px;font-size:18px;line-height:1.55}
+.three .fix b{display:block;font-size:23px;color:var(--ink);margin-bottom:4px}
+.three .go{font-size:15px;font-weight:700;color:var(--muted)}
+.bigtbl{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center}
+.bigtbl table{font-size:19px}
+.bigtbl th{font-size:14px;padding:10px 14px}
+.bigtbl td{padding:11px 14px;line-height:1.45}
+.bigtbl td:first-child{font-weight:900;white-space:nowrap}
+.chip{display:inline-block;font-size:12.5px;font-weight:900;border-radius:999px;padding:2px 10px;white-space:nowrap;background:color-mix(in srgb,var(--c) 16%,var(--paper));color:var(--ink);border:1px solid color-mix(in srgb,var(--c) 45%,var(--paper))}
+.src{font-size:13px;color:var(--muted)}
+.src a{color:var(--muted)}
+/* 對話 */
+.talks{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:24px;flex:1;min-height:0;max-height:600px}
+.talk{display:flex;flex-direction:column;justify-content:space-between;gap:8px;border:1px solid var(--line);border-radius:12px;padding:18px 20px;background:var(--paper);min-height:0}
+.talk h3{display:flex;align-items:center;gap:10px;font-size:21px}
+.talk h3 i{font-style:normal;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:#fff;font-family:var(--f-display);font-size:16px;flex:none}
+.talk.bad h3 i{background:var(--mag)}.talk.good h3 i{background:var(--blue)}
+.say{display:flex;gap:10px;align-items:flex-start;font-size:17px;line-height:1.5}
+.say .who{flex:none;width:44px;font-size:12.5px;font-weight:900;color:var(--muted);padding-top:4px}
+.say p{background:var(--soft);border-radius:10px;padding:7px 12px;min-width:0}
+.say.me p{background:color-mix(in srgb,var(--blue) 11%,var(--paper))}
+.talk.bad .say.me p{background:color-mix(in srgb,var(--mag) 10%,var(--paper))}
+.say .tk{display:inline-block;font-size:12px;font-weight:900;color:var(--blue);margin-left:6px;white-space:nowrap}
+.talk .key{font-size:15.5px;border-top:1px dashed var(--line);padding-top:10px;line-height:1.55}
+/* QR 示範卡 */
+.qrdemo{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;border:2px solid var(--ink);border-radius:14px;padding:16px;background:var(--paper)}
+.qrdemo img{width:170px;height:170px;background:#fff}
+.qrdemo b{font-size:22px;line-height:1.3}.qrdemo span{font-size:14px;color:var(--muted);line-height:1.5}
+.sidecol{display:flex;flex-direction:column;gap:12px;min-width:0}
+/* 一條線 */
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;flex:1;min-height:0;max-height:500px;counter-reset:f}
+.flow>div{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:14px;padding:24px 26px;background:color-mix(in srgb,var(--c) 11%,var(--paper));border-top:8px solid var(--c)}
+.flow>div+div{border-left:1px solid var(--paper)}
+.flow h3{font-size:32px}
+.flow ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px;font-size:18.5px;line-height:1.5}
+.flow li{padding-left:18px;position:relative}.flow li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:2px;background:var(--c)}
+.flow .out{font-size:15.5px;font-weight:700;color:var(--muted);border-top:1px dashed color-mix(in srgb,var(--c) 50%,var(--paper));padding-top:10px}
+.cover h1.mi{font-size:68px}
+.steps li p a{color:var(--blue)}
+@media (min-width:901px){
+  .slide>.cols.pgrid>.prompt{justify-content:flex-start;gap:8px;font-size:18px;line-height:1.7}
+  .check.tight label{padding:7px 16px;font-size:17px;line-height:1.4}.check.tight small{font-size:13.5px}
+  .bigtbl table{font-size:19.5px}.bigtbl td{padding:10px 14px}.slide>.cols.pgrid.six>.prompt{font-size:16px;line-height:1.6}
+  .bigtbl.compact td:last-child{white-space:nowrap}.bigtbl.compact table{font-size:17px}.bigtbl.compact td{padding:8px 12px;line-height:1.4}.bigtbl.compact th{padding:6px 12px}
+  .flow ul{font-size:21px;gap:16px}.flow h3{font-size:36px}.flow .out{font-size:16.5px}
+}
+@media (max-width:900px){
+  .four,.three,.flow,.talks{grid-template-columns:minmax(0,1fr);max-height:none}
+  .four h3,.flow h3{font-size:26px}.part .no{font-size:72px}.cover h1.mi{font-size:34px}
+  .bigtbl table{font-size:15px}.bigtbl td:first-child{white-space:normal}
+  .flow>div+div{border-left:0}
+}

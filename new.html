@@ -1,0 +1,407 @@
+<!-- 苗栗場次新增頁面；由 build.py 依 data-title 取用 -->
+
+<section class="slide cover" data-title="封面">
+  <div class="confetti" aria-hidden="true">
+    <i style="left:66%;top:7%;width:46px;height:46px;background:var(--blue)"></i>
+    <i style="left:80%;top:12%;width:20px;height:20px;background:var(--lime);animation-delay:-2s"></i>
+    <i style="left:92%;top:8%;width:30px;height:30px;background:var(--mag);animation-delay:-1s"></i>
+    <i style="left:55%;top:13%;width:16px;height:16px;background:var(--mag);animation-delay:-2.5s"></i>
+    <i style="left:92%;top:84%;width:34px;height:34px;background:var(--amber);animation-delay:-3s"></i>
+    <i style="left:60%;top:88%;width:18px;height:18px;background:var(--sky);animation-delay:-5s"></i>
+  </div>
+  <div class="cover-grid">
+  <div class="cover-main">
+  <div class="eyebrow"><span class="sq"></span>苗栗縣衛生局 ICOPE 分享交流會</div>
+  <h1 class="mi"><span class="en">ICOPE <b>×</b> AI</span>收案、衛教、轉介、<br>資源連結，做得更省力</h1>
+  <p class="lede">收案用講的、衛教單張請 AI 打草稿、轉介資源整理成一張表、再用社區處方箋把醫療和非醫療資源接起來。</p>
+  <div class="meta">
+    <div><small>日期</small><strong>12/9（三）</strong></div>
+    <div><small>時間</small><strong>09:00–11:00</strong></div>
+    <div><small>地點</small><strong>苗栗縣政府衛生局 201 會議室</strong></div>
+    <div><small>講師</small><strong>鍾孟修 職能治療師</strong></div>
+  </div>
+  </div>
+  <div class="coverqrs">
+  <a class="coverqr" href="https://icope-leaflets-tw-2026.tedandet.chatgpt.site" target="_blank" rel="noopener"><img src="img/qr-leaflets.svg" alt="ICOPE 衛教單張資料庫 QR code"><span><b>衛教單張資料庫</b>24 份 A4 直接下載</span></a>
+  <div class="coverqr" style="border:2px solid var(--ink)"><img src="img/qr-deck.svg" alt="掃描開啟本網頁型簡報"><span><b>帶走簡報</b>mattsue1003.github.io/miaoli-icope-share</span></div>
+  </div>
+  </div>
+</section>
+
+<section class="slide" data-title="今天的地圖">
+  <div class="eyebrow" style="--c:var(--amber)"><span class="sq"></span>今天的地圖</div>
+  <h2>四個題目，各帶一個馬上能用的做法</h2>
+  <p class="lede">兩小時。每一段先講卡在哪裡，再示範工具。點卡片直接跳到那一段。</p>
+  <div class="four">
+    <a href="{{s:收案：把打字的時間還給長輩}}" style="--c:var(--blue)">
+      <div><div class="k">01　25 分鐘</div><h3>收案</h3></div>
+      <p class="q">評估問完了，紀錄還沒打；回到辦公室已經忘了一半。</p>
+      <p class="do">語音輸入<small>用講的把紀錄打完，再請 AI 整理成固定格式</small></p>
+    </a>
+    <a href="{{s:衛教：先找現成的，再用 AI 做在地版}}" style="--c:var(--amber)">
+      <div><div class="k">02　30 分鐘</div><h3>衛教</h3></div>
+      <p class="q">手邊的單張不合用，自己做又沒時間、沒美編。</p>
+      <p class="do">AI 做衛教單張<small>先找現成資料庫，再參考風格做在地版</small></p>
+    </a>
+    <a href="{{s:轉介：三個卡點，三個做法}}" style="--c:var(--mag)">
+      <div><div class="k">03　35 分鐘</div><h3>轉介</h3></div>
+      <p class="q">不知道轉給誰；長輩說「不用啦」；單張給了，電話沒打。</p>
+      <p class="do">資源表＋晤談＋QR<small>Gemini 任務建試算表、動機式晤談、一掃就撥電話</small></p>
+    </a>
+    <a href="{{s:資源連結：社區處方箋}}" style="--c:var(--sky)">
+      <div><div class="k">04　20 分鐘</div><h3>資源連結</h3></div>
+      <p class="q">在地資源散在各科室、各網站，更新也跟不上。</p>
+      <p class="do">AI 整理＋社區處方箋<small>醫療、非醫療資源一起盤點，每一筆附來源</small></p>
+    </a>
+  </div>
+  <p class="muted" style="font-size:15px">開場與觀念 10 分鐘　｜　按 <span class="kbd">→</span> 下一頁、<span class="kbd">↓</span> 下一個步驟、<span class="kbd">T</span> 目錄、<span class="kbd">F</span> 全螢幕，截圖點一下可以放大</p>
+</section>
+
+<!-- ───────── 一、收案 ───────── -->
+<section class="slide" data-title="收案：把打字的時間還給長輩">
+  <div class="eyebrow" style="--c:var(--blue)"><span class="sq"></span>01　收案</div>
+  <h2>收案技巧：把打字的時間，還給長輩</h2>
+  <p class="lede">評估的品質來自你看著長輩、聽他說話的那幾分鐘。紀錄這件事，用講的。</p>
+  <div class="cols" style="--n:2">
+    <div class="box">
+      <h3 style="color:var(--mag)">收案現場常見的卡點</h3>
+      <ul class="list" style="font-size:19px;gap:14px;line-height:1.55">
+        <li>一邊問、一邊低頭打字，長輩覺得你在填表，不是在關心他</li>
+        <li>當下只勾量表，觀察到的細節（走路的樣子、家屬說的話）沒記下來</li>
+        <li>回到辦公室才補紀錄，一天收好幾案，內容開始混在一起</li>
+        <li>電話追蹤講完，紀錄只剩「已追蹤，無異狀」</li>
+      </ul>
+    </div>
+    <div class="box fill">
+      <h3 style="color:var(--blue)">語音輸入用在這四個時間點</h3>
+      <div class="tbl"><table style="font-size:17.5px">
+        <tr><th>時間點</th><th>用講的做什麼</th></tr>
+        <tr><td><b>評估一結束</b></td><td>走出門口，對手機口述 1 分鐘：六力結果、觀察、家屬的話</td></tr>
+        <tr><td><b>回到座位</b></td><td>把口述文字貼給 AI，整理成單位固定的紀錄格式</td></tr>
+        <tr><td><b>電話追蹤後</b></td><td>掛上電話馬上口述：有沒有去、卡在哪、下一步</td></tr>
+        <tr><td><b>邀約之前</b></td><td>口述這位長輩的狀況，請 AI 擬一段邀約說法</td></tr>
+      </table></div>
+      <div class="note" style="--c:var(--mag)"><b>界線</b><span>口述時用代號（個案A、80 多歲女性），不唸姓名、身分證、電話、地址。</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" data-title="收案 口述之後的四個提示詞">
+  <div class="eyebrow" style="--c:var(--blue)"><span class="sq"></span>收案　口述之後</div>
+  <h2>講完之後，貼上這四個提示詞</h2>
+  <div class="cols pgrid" style="--n:2">
+    <div class="prompt"><div class="lab">① 口述變評估紀錄<button class="copy">複製</button></div>以下是我剛完成的 ICOPE 評估口述，請整理成：1. 個案代號／性別年齡層　2. 六力結果表（正常或異常）　3. 我觀察到的事　4. 異常項目的衛教重點與轉介建議　5. 下次追蹤方式與時間。
+不確定的地方用【？】標出，不要加入我沒說的內容。
+口述內容：（貼上）</div>
+    <div class="prompt"><div class="lab">② 電話追蹤紀錄<button class="copy">複製</button></div>以下是我剛打完追蹤電話的口述，請整理成三行：1. 轉介或衛教後有沒有執行　2. 沒執行的原因（用長輩或家屬的原話）　3. 我們約定的下一步與日期。50 字以內一行，不要加我沒說的內容。
+口述內容：（貼上）</div>
+    <div class="prompt"><div class="lab">③ 邀約說法<button class="copy">複製</button></div>我要邀請一位（75 歲、獨居、常來衛生所量血壓）的長輩做長者功能評估。請幫我擬三種 30 秒內講得完的邀約說法：台灣國語口吻、不用專有名詞、先講對他的好處、最後給他選擇（今天做或約下次）。</div>
+    <div class="prompt"><div class="lab">④ 今天的收案小結<button class="copy">複製</button></div>以下是我今天幾筆評估的口述（都已用代號）。請列成表格：代號、異常面向、已給的衛教、要轉介的單位、追蹤日期。最後列出「明天要打的電話」清單。
+口述內容：（貼上）</div>
+  </div>
+</section>
+
+<!-- ───────── 二、衛教 ───────── -->
+<section class="slide" data-title="衛教：先找現成的，再用 AI 做在地版">
+  <div class="eyebrow" style="--c:var(--amber)"><span class="sq"></span>02　衛教</div>
+  <h2>衛教單張：先找現成的，不夠再請 AI 做在地版</h2>
+  <p class="lede">國健署已經有很多素材。AI 最適合做的是「把它變成我們這個鄉鎮、這位長輩看得懂的版本」。</p>
+  <div class="three">
+    <div style="--c:var(--amber)">
+      <p class="stuck"><small>STEP 1</small>先找現成的</p>
+      <div class="fix"><b>資料庫直接下載</b>ICOPE 衛教單張資料庫 24 份 A4、健康九九＋、國健署長者量六力專區</div>
+      <a class="go" href="{{s:衛教 ICOPE 衛教單張資料庫}}">看資料庫怎麼用 →</a>
+    </div>
+    <div style="--c:var(--blue)">
+      <p class="stuck"><small>STEP 2</small>內容要有根據</p>
+      <div class="fix"><b>把手冊交給 AI 讀</b>上傳國健署或 WHO 手冊，規定「只能根據這份文件回答，標出頁碼」</div>
+      <a class="go" href="{{s:衛教 Chrome 問問 Gemini 讀手冊}}">看怎麼讀手冊 →</a>
+    </div>
+    <div style="--c:var(--mag)">
+      <p class="stuck"><small>STEP 3</small>做成在地版單張</p>
+      <div class="fix"><b>參考風格＋加上在地資訊</b>拿一張喜歡的海報當參考，加上本鄉鎮的據點、電話、QR code</div>
+      <a class="go" href="{{s:衛教 ChatGPT 參考風格做衛教單張}}">看怎麼做單張 →</a>
+    </div>
+  </div>
+</section>
+
+<section class="slide" data-title="衛教 ICOPE 衛教單張資料庫">
+  <div class="eyebrow" style="--c:var(--amber)"><span class="sq"></span>衛教　現成資源</div>
+  <h2>ICOPE 衛教單張資料庫：24 份 A4，搜尋就能下載</h2>
+  <div class="stepper" data-stepper>
+    <ol class="steps">
+      <li data-img="img/lf01_home.jpg" data-cap="首頁：24 份 A4 單張，分核心衛教、轉介指引、通用補充三個系列"><span class="n">1</span><div><b>打開資料庫</b><p>掃右邊 QR 或點連結。給醫療、照護與社區專業人員用，這個網站本身也是用 AI（ChatGPT）做的。</p></div></li>
+      <li data-img="img/lf02_library.jpg" data-cap="搜尋「跌倒、失智、吞嚥、長照」等關鍵字，或依系列、主題篩選"><span class="n">2</span><div><b>搜尋或依主題篩選</b><p>六力之外，還有用藥、社會資源、口腔吞嚥、睡眠、排尿、照顧者等主題。</p></div></li>
+      <li data-img="img/lf03_referral.jpg" data-cap="轉介指引系列：每個面向的轉介時機、科別、要準備的資料、緊急警訊"><span class="n">3</span><div><b>「轉介指引」系列</b><p>認知、行動、營養、聽力、視力等各一張，寫清楚什麼時候轉、轉哪一科、要帶什麼。</p></div></li>
+      <li data-img="img/lf04_zoom.jpg" data-cap="放大觀看：可以直接投影給長輩看，或下載圖片、PDF 列印"><span class="n">4</span><div><b>放大、下載圖片或 PDF</b><p>現場用平板放大給長輩看；要發的就下載 PDF 印 A4。</p></div></li>
+      <li data-img="img/lf05_resources.jpg" data-cap="56 項手冊收錄的影音與 QR 資源"><span class="n">5</span><div><b>56 項影音與 QR 資源</b><p>手冊裡的影片連結都整理好，衛教時可以直接放給長輩看。</p></div></li>
+      <li data-img="img/lf07_assess.jpg" data-cap="電子評估：在網頁上直接填初評"><span class="n">6</span><div><b>評估表單與電子評估</b><p>10 份評估表單可下載；也可以在網頁上直接做電子評估。內容請以國健署最新版為準。</p></div></li>
+    </ol>
+    <div class="sidecol">
+      <figure class="shot" style="flex:1"><div class="stepbar"></div><div class="frame"><img alt=""></div><figcaption><span class="cap"></span><span class="hint">↓ 下一步</span></figcaption></figure>
+      <div class="dl dl-row"><img src="img/qr-leaflets.svg" alt="ICOPE 衛教單張資料庫 QR code" style="width:84px;height:84px;background:#fff"><b>ICOPE 衛教單張資料庫</b><a href="https://icope-leaflets-tw-2026.tedandet.chatgpt.site" target="_blank" rel="noopener">開啟網站 ↗</a><a href="https://health99.hpa.gov.tw/health99/HealthEducation?siteId=1&nodeId=12" target="_blank" rel="noopener">健康九九＋ 衛教素材 ↗</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" data-title="衛教 單張交出去前的檢查">
+  <div class="eyebrow" style="--c:var(--amber)"><span class="sq"></span>衛教　覆核</div>
+  <h2>AI 做的單張，交到長輩手上前先過這六關</h2>
+  <div class="cols" style="--n:2">
+    <ul class="check tight">
+      <li><label><input type="checkbox" id="e1"><span><b>內容有出處</b><br><small class="muted">每一個建議都對得回國健署或 WHO 手冊，標得出頁碼。</small></span></label></li>
+      <li><label><input type="checkbox" id="e2"><span><b>數字、切點、次數自己核對過</b><br><small class="muted">「每週 150 分鐘」「5 次起立」這類數字，AI 最常寫錯。</small></span></label></li>
+      <li><label><input type="checkbox" id="e3"><span><b>圖上的字沒有錯字、怪字</b><br><small class="muted">AI 生成的圖常有筆畫錯誤，用 Canva 魔法圖層改掉。</small></span></label></li>
+      <li><label><input type="checkbox" id="e4"><span><b>長輩看得懂</b><br><small class="muted">字夠大、一張一個重點、沒有英文縮寫。</small></span></label></li>
+      <li><label><input type="checkbox" id="e5"><span><b>電話、地址是打過確認的</b><br><small class="muted">在地資源的聯絡方式，一律以單位官網或親自撥打為準。</small></span></label></li>
+      <li><label><input type="checkbox" id="e6"><span><b>有專業人員覆核、寫上製作日期</b><br><small class="muted">誰看過、哪一天做的，半年後才知道要不要更新。</small></span></label></li>
+    </ul>
+    <div class="sidecol">
+      <div class="note" style="--c:var(--blue)"><b>一張單張的三個區塊</b><span>上面：一句話講這張要幫你什麼。中間：三個在家就能做的事。下面：什麼情況要找誰，附上電話 QR。</span></div>
+      <div class="prompt"><div class="lab">提示詞・在地版衛教單張<button class="copy">複製</button></div>參考我上傳的海報風格，做一張 A4 直式衛教單張，對象是 65 歲以上長輩。主題：（行動力：走得穩）。內容只能根據我上傳的手冊。版面三區：一句話重點、三個在家可以做的事（配插圖）、什麼情況要找誰。右下角留一個 4 公分的空白方框，我要放電話 QR code。字要大，繁體中文，不要出現英文縮寫。</div>
+      <div class="note" style="--c:var(--lime)"><b>留白給 QR</b><span>請 AI 留一個空白方框，再把「QR 工具箱」做的撥號 QR 貼上去，不要讓 AI 自己畫 QR code。</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── 三、轉介 ───────── -->
+<section class="slide" data-title="轉介：三個卡點，三個做法">
+  <div class="eyebrow" style="--c:var(--mag)"><span class="sq"></span>03　轉介</div>
+  <h2>轉介卡住的三個地方，各有一個做法</h2>
+  <p class="lede">轉介單開出去只是開始。長輩真的走到那個單位，才算轉介成功。</p>
+  <div class="three">
+    <div style="--c:var(--blue)">
+      <p class="stuck"><small>卡點 1</small>「這個要轉給誰？電話幾號？」</p>
+      <div class="fix"><b>一張共用的轉介資源表</b>用 Gemini「任務」建立 Google 試算表，全單位共用、可以篩選</div>
+      <a class="go" href="{{s:轉介 Gemini 任務建立轉介資源表}}">看怎麼建表 →</a>
+    </div>
+    <div style="--c:var(--mag)">
+      <p class="stuck"><small>卡點 2</small>長輩說「老了都這樣，不用啦」</p>
+      <div class="fix"><b>動機式晤談</b>不說服、不嚇他，讓長輩自己說出想改變的理由</div>
+      <a class="go" href="{{s:轉介 動機式晤談：長輩說「不用啦」}}">看對話示範 →</a>
+    </div>
+    <div style="--c:var(--amber)">
+      <p class="stuck"><small>卡點 3</small>單張帶回家，電話一直沒打</p>
+      <div class="fix"><b>QR code 一掃就撥號</b>把轉介單位電話做成 QR，長輩或家屬用相機一掃就撥出去</div>
+      <a class="go" href="{{s:轉介 QR 工具箱：一掃就撥電話}}">看怎麼做 QR →</a>
+    </div>
+  </div>
+</section>
+
+<section class="slide" data-title="轉介 Gemini 任務建立轉介資源表">
+  <div class="eyebrow" style="--c:var(--mag)"><span class="sq"></span>轉介　資源表</div>
+  <h2>用 Gemini「任務」，建一張全單位共用的轉介資源表</h2>
+  <div class="stepper" data-stepper>
+    <ol class="steps">
+      <!--SHEETSTEPS-->
+      <li data-img="img/sl01_task_prompt.jpg" data-cap="gemini.google.com：輸入框上方「對話｜任務」，點「任務」"><span class="n">1</span><div><b>切到「任務」，貼上提示詞</b><p>任務模式會自己規劃、上網查、建檔案。把下方提示詞的（ ）換成你的鄉鎮市。</p></div></li>
+      <li data-img="img/sl02_task_done.jpg" data-cap="任務完成後會交出檔案（畫面是做簡報的任務，流程相同）"><span class="n">2</span><div><b>等它查完、建好表</b><p>過程會顯示它查了哪些網頁。通常要幾分鐘，可以先去做別的事。</p></div></li>
+      <li data-img="img/sl04_export.jpg" data-cap="右上角「匯出」→ 存到雲端硬碟，變成可以共用的 Google 試算表"><span class="n">3</span><div><b>存到雲端硬碟，開共用</b><p>存成 Google 試算表後按「共用」，同事都能篩選、更新。</p></div></li>
+      <li data-img="img/sl07_task_last.jpg" data-cap="AI 查到的數字、電話、帳號都要核對（畫面是簡報任務的最後一頁）"><span class="n">4</span><div><b>逐筆打電話確認</b><p>AI 查到的電話可能是舊的。確認過的填上「最後確認日期」，沒確認的標「待確認」。</p></div></li>
+      <!--/SHEETSTEPS-->
+    </ol>
+    <div class="sidecol">
+      <figure class="shot" style="flex:1"><div class="stepbar"></div><div class="frame"><img alt=""></div><figcaption><span class="cap"></span><span class="hint">↓ 下一步</span></figcaption></figure>
+      <div class="prompt" style="font-size:14.5px;line-height:1.55;max-height:48%"><div class="lab">提示詞・任務模式建轉介資源表<button class="copy">複製</button></div>幫我建立一份 Google 試算表「（苗栗縣○○鄉鎮）ICOPE 轉介資源表」。
+欄位：對應面向（認知／行動／營養／視力／聽力／憂鬱／用藥／社會照護）、類別（醫療／非醫療）、單位名稱、提供什麼服務、電話、地址、服務時間、費用或補助、聯絡窗口、最後確認日期、來源網址。
+請上網查官方資料（gov.tw、醫院與機構官網），每一列附來源網址；查不到的欄位留空並寫「待確認」，不要猜電話。
+第一列凍結並加上篩選，「對應面向」「類別」做成下拉選單。</div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" data-title="轉介 苗栗在地資源示範表">
+  <div class="eyebrow" style="--c:var(--mag)"><span class="sq"></span>轉介　示範</div>
+  <h2>示範：AI 查出來的苗栗在地資源表</h2>
+  
+  <div class="bigtbl tbl compact"><table>
+    <tr><th>類別</th><th>面向</th><th>單位</th><th>提供什麼</th><th>電話</th></tr>
+    <tr><td><span class="chip" style="--c:var(--blue)">醫療</span></td><td>認知</td><td>失智共同照護中心（大千綜合醫院、為恭紀念醫院）</td><td>疑似失智轉介、個案與照顧者諮詢</td><td>大千 037-357125 #72025<br>為恭 037-676811 #83013</td></tr>
+    <tr><td><span class="chip" style="--c:var(--blue)">醫療</span></td><td>行動</td><td>衛福部苗栗醫院、大千綜合醫院 復健</td><td>物理治療、居家復能</td><td>苗醫 037-261920<br>大千 037-357125</td></tr>
+    <tr><td><span class="chip" style="--c:var(--blue)">醫療</span></td><td>憂鬱</td><td>大千醫療社團法人南勢醫院 精神科</td><td>心理疾病鑑定及衛教</td><td>037-369936</td></tr>
+    <tr><td><span class="chip" style="--c:var(--amber)">非醫療</span></td><td>營養</td><td>衛生局 社區營養推廣中心</td><td>預約營養諮詢</td><td>037-558540</td></tr>
+    <tr><td><span class="chip" style="--c:var(--amber)">非醫療</span></td><td>行動、聽力</td><td>輔具資源中心（北區苗栗市、南區通霄鎮）</td><td>輔具評估、租借、維修</td><td>北區 037-268462<br>南區 037-752642</td></tr>
+    <tr><td><span class="chip" style="--c:var(--amber)">非醫療</span></td><td>憂鬱</td><td>社區心理衛生中心（後龍、苗栗、頭份、通霄）</td><td>免費心理諮商</td><td>037-558902</td></tr>
+    <tr><td><span class="chip" style="--c:var(--amber)">非醫療</span></td><td>認知</td><td>失智社區服務據點（全縣 11 處）</td><td>認知促進、照顧者支持、共餐</td><td>查一覽表</td></tr>
+    <tr><td><span class="chip" style="--c:var(--amber)">非醫療</span></td><td>社會照護</td><td>長期照護管理中心（後龍總站，另有分站）</td><td>長照 2.0 申請與評估</td><td>1966</td></tr>
+  </table></div>
+  <p class="src"><b>上台前請再核對：</b>部分電話出自 114 年的資源清冊，分機可能已異動。來源：<a href="https://www.mlshb.gov.tw/nc/article?id=f56924fa-8387-4fa6-a53f-58d34b33875c" target="_blank" rel="noopener">衛生局 ICOPE 社區長者可用相關資源</a>、<a href="https://www.mlshb.gov.tw/nc/article?id=ba48b78a-c450-4a1a-96d9-1f5085cee49b" target="_blank" rel="noopener">115 年長者內在能力檢測推動計畫</a>、<a href="https://longcare.miaoli.gov.tw/cp.aspx?n=2277" target="_blank" rel="noopener">失智症照護服務單位一覽表</a>、<a href="https://assist.miaoli.gov.tw/introduction" target="_blank" rel="noopener">輔具資源中心</a>、<a href="https://www.mlshb.gov.tw/nc/article?id=2d3c4f0e-a6fb-4973-9195-5cac147a1bb3" target="_blank" rel="noopener">社區心理衛生中心</a></p>
+</section>
+
+<section class="slide" data-title="轉介 動機式晤談實務指南">
+  <div class="eyebrow" style="--c:var(--mag)"><span class="sq"></span>轉介　動機式晤談</div>
+  <h2>動機式晤談：讓長輩自己說出想改變的理由</h2>
+  <div class="stepper" data-stepper>
+    <ol class="steps">
+      <li data-img="img/mi01_home.jpg" data-cap="動機式晤談實務指南：醫療、長照、身心障礙服務都能用"><span class="n">1</span><div><b>不靠說服，不靠嚇</b><p>長輩對改變常常是「又想又不想」。我們的工作是陪他把「想」的那一邊說出來。</p></div></li>
+      <li data-img="img/mi02_spirit.jpg" data-cap="四種精神：夥伴、接納、慈悲、賦能；四個任務：投入、聚焦、喚起、規劃"><span class="n">2</span><div><b>四個任務：投入 → 聚焦 → 喚起 → 規劃</b><p>先建立關係，再一起選一件事談，引出他的理由，最後才訂下一步。關係鬆掉就回到「投入」。</p></div></li>
+      <li data-img="img/mi03_oars.jpg" data-cap="OARS：開放式問句、肯定、反映、摘要"><span class="n">3</span><div><b>基本功 OARS</b><p>開放式問句、具體的肯定、反映、摘要。反映的次數要比提問多，連問三題就像在審問。</p></div></li>
+      <li data-img="img/mi09_epe.jpg" data-cap="提供訊息三步驟：先問、再給、再問"><span class="n">4</span><div><b>衛教時：先問、再給、再問</b><p>先問他已經知道什麼；取得同意後給簡短資訊；再問他聽完的想法。這樣衛教才不會變說教。</p></div></li>
+      <li data-img="img/mi08_ruler.jpg" data-cap="準備度尺規：點一個分數，看可以怎麼接話"><span class="n">5</span><div><b>準備度尺規：0 到 10 分</b><p>「你有多想去試一次？」重點在追問：「為什麼是 4 分，不是 1 分？」他回答的就是改變的理由。</p></div></li>
+      <li data-img="img/mi05_cases.jpg" data-cap="情境示範：門診衛教、不想出門走路、不肯用助行器、拒絕洗澡等"><span class="n">6</span><div><b>情境示範與口袋卡</b><p>網站有醫療、長照、身心障礙、家屬的對話示範，每句標出技巧；最後有口袋卡可以印。</p></div></li>
+    </ol>
+    <div class="sidecol">
+      <figure class="shot" style="flex:1"><div class="stepbar"></div><div class="frame"><img alt=""></div><figcaption><span class="cap"></span><span class="hint">↓ 下一步</span></figcaption></figure>
+      <div class="dl dl-row"><img src="img/qr-mi.svg" alt="動機式晤談實務指南 QR code" style="width:84px;height:84px;background:#fff"><b>動機式晤談實務指南</b><a href="https://mattsue1003.github.io/motivational-interviewing/" target="_blank" rel="noopener">開啟網站 ↗</a><a href="https://mattsue1003.github.io/follow-order-skill/" target="_blank" rel="noopener">怎麼讓長輩願意動起來 ↗</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" data-title="轉介 動機式晤談：長輩說「不用啦」">
+  <div class="eyebrow" style="--c:var(--mag)"><span class="sq"></span>轉介　對話示範</div>
+  <h2>行動力異常，阿嬤說「老了都這樣，不用啦」</h2>
+  <div class="talks">
+    <div class="talk bad">
+      <h3><i>✕</i>說服版</h3>
+      <div class="say me"><span class="who">評估</span><p>阿嬤，你這個分數不及格，再不運動會跌倒喔。</p></div>
+      <div class="say"><span class="who">阿嬤</span><p>老了都這樣啦。</p></div>
+      <div class="say me"><span class="who">評估</span><p>不行啦，跌倒很嚴重。我幫你轉介運動班，一定要去喔。</p></div>
+      <div class="say"><span class="who">阿嬤</span><p>好啦好啦。</p></div>
+      <p class="key"><b>結果：</b>轉介單開了，人沒去。她說「好」是為了讓對話結束。</p>
+    </div>
+    <div class="talk good">
+      <h3><i>○</i>動機式晤談版</h3>
+      <div class="say me"><span class="who">評估</span><p>剛剛起立坐下做完，你自己覺得腳力跟去年比怎麼樣？<span class="tk">開放式問句</span></p></div>
+      <div class="say"><span class="who">阿嬤</span><p>有比較沒力啦。不過我還是想自己去菜市場。</p></div>
+      <div class="say me"><span class="who">評估</span><p>自己去菜市場，對你很重要。<span class="tk">反映改變語言</span></p></div>
+      <div class="say me"><span class="who">評估</span><p>我可以說說附近其他長輩怎麼練腳力嗎？<span class="tk">請求同意</span>　活動中心每週有運動班，走路五分鐘。你聽了覺得怎麼樣？<span class="tk">再給、再問</span></p></div>
+      <div class="say"><span class="who">阿嬤</span><p>阿好也有去……去看一次好了。</p></div>
+      <div class="say me"><span class="who">評估</span><p>你願意先去看一次。<span class="tk">肯定</span>　我把電話做成 QR 貼在單張上，女兒一掃就能幫你問。<span class="tk">規劃</span></p></div>
+      <p class="key"><b>關鍵：</b>不重複「跌倒很危險」。抓住「想自己去菜市場」，把轉介連到她在乎的事。</p>
+    </div>
+  </div>
+</section>
+
+<section class="slide" data-title="轉介 QR 工具箱：一掃就撥電話">
+  <div class="eyebrow" style="--c:var(--mag)"><span class="sq"></span>轉介　QR 工具箱</div>
+  <h2>把轉介電話做成 QR：長輩一掃就撥出去</h2>
+  <div class="stepper" data-stepper>
+    <ol class="steps">
+      <li data-img="img/qt01_home.jpg" data-cap="QR 工具箱：通訊錄、撥電話、行事曆、Wi-Fi、地圖導航、網址、純文字"><span class="n">1</span><div><b>打開 QR 工具箱</b><p>單一網頁，不連網也能用。資料只在這台裝置的瀏覽器裡處理，不會上傳。</p></div></li>
+      <li data-img="img/qt02_tel_empty.jpg" data-cap="撥電話：填這支電話是誰的、電話號碼、服務時間"><span class="n">2</span><div><b>選「撥電話」，填三格</b><p>單位名稱、電話（分機也可以）、服務時間。不要填個案資料。</p></div></li>
+      <li data-img="img/qt03_tel_done.jpg" data-cap="按「產生 QR code」：名稱、電話、服務時間會印在 QR 下面"><span class="n">3</span><div><b>產生 QR code</b><p>下載圖片貼到衛教單張、轉介單，或直接列印成小卡。</p></div></li>
+      <li data-img="img/qt04_big.jpg" data-cap="放大給對方掃：長輩用手機相機對準，跳出撥號畫面，按一下就撥出"><span class="n">4</span><div><b>現場放大給長輩掃</b><p>用手機相機對準就會跳出撥號畫面。當場陪他撥第一通，成功率最高。</p></div></li>
+      <li data-img="img/qt01_home.jpg" data-cap="同一個工具箱：地圖導航、行事曆也能做成 QR"><span class="n">5</span><div><b>延伸：地圖導航、行事曆</b><p>據點位置做成導航 QR；運動班時間做成行事曆 QR，掃了就排進手機、會提醒。</p></div></li>
+    </ol>
+    <div class="sidecol">
+      <figure class="shot" style="flex:1"><div class="stepbar"></div><div class="frame"><img alt=""></div><figcaption><span class="cap"></span><span class="hint">↓ 下一步</span></figcaption></figure>
+      <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px">
+        <div class="dl dl-row"><img src="img/qr-qrtool.svg" alt="QR 工具箱 QR code" style="width:84px;height:84px;background:#fff"><b>QR 工具箱</b><a href="https://mattsue1003.github.io/qr-toolbox/" target="_blank" rel="noopener">開啟網站 ↗</a></div>
+        <div class="dl dl-row" style="border:2px solid var(--ink)"><img src="img/qr-tel1966.svg" alt="撥打 1966 長照專線的 QR code" style="width:84px;height:84px;background:#fff"><b>現場試掃</b><span style="font-size:14px;color:var(--muted)">1966 長照專線<br>掃了會跳出撥號畫面</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── 四、資源連結 ───────── -->
+<section class="slide" data-title="資源連結：社區處方箋">
+  <div class="eyebrow" style="--c:var(--sky)"><span class="sq"></span>04　資源連結</div>
+  <h2>社區處方箋：開給長輩的，不只有醫療</h2>
+  <p class="lede">評估出異常之後，除了轉給醫院，還要把長輩接到社區裡的運動、共餐、學習與人際連結。</p>
+  <div class="cols" style="--n:2">
+    <div class="box" style="display:flex;flex-direction:column;justify-content:space-between;gap:14px">
+      <h3 style="color:var(--sky)">什麼是社區（社會）處方箋</h3>
+      <ul class="list" style="font-size:19px;gap:14px;line-height:1.55">
+        <li>由專業人員把人<b>連結到非醫療的社區資源</b>：運動班、園藝、共餐、志工、學習、社團</li>
+        <li>處理的是藥物解決不了的事：孤單、沒有動力、不出門、沒有人陪</li>
+        <li>關鍵角色是「連結者」：知道在地有什麼、陪長輩走到第一次</li>
+      </ul>
+      <div class="note" style="--c:var(--sky)"><b>對我們來說</b><span>ICOPE 評估人員最清楚長輩哪一力掉了，也最有機會當那位連結者。</span></div>
+    </div>
+    <div class="box fill" style="display:flex;flex-direction:column;justify-content:space-between;gap:12px">
+      <h3 style="color:var(--mag)">116 年服務須知的六種介入</h3>
+      <div class="tbl"><table style="font-size:18px">
+        <tr><td><span class="chip" style="--c:var(--blue)">醫療</span></td><td><b>轉介醫療院所</b></td></tr>
+        <tr><td><span class="chip" style="--c:var(--blue)">醫療</span></td><td><b>連結失智共同照護中心</b></td></tr>
+        <tr><td><span class="chip" style="--c:var(--amber)">非醫療</span></td><td><b>連結社區據點</b>：預防及延緩失能方案據點、輔具服務點等</td></tr>
+        <tr><td><span class="chip" style="--c:var(--amber)">非醫療</span></td><td><b>連結長期照顧管理中心</b></td></tr>
+        <tr><td><span class="chip" style="--c:var(--lime)">自己來</span></td><td><b>居家健康管理</b>、<b>服務單位直接介入</b>（衛教）</td></tr>
+      </table></div>
+      <p class="src">官方文件的用詞是「個人介入計畫」「連結社區據點」，沒有直接寫「社區處方箋」，做的事情相同。出處：<a href="https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/463/RelFile/77378/544792/ae91457a-b7e9-45e8-9c93-95391b529ca1.pdf" target="_blank" rel="noopener">116 年長者功能評估服務須知（公版）</a>；苗栗縣 116 年公告請以衛生局為準。</p>
+    </div>
+  </div>
+</section>
+
+<section class="slide" data-title="資源連結 六力對應的醫療與非醫療資源">
+  <div class="eyebrow" style="--c:var(--sky)"><span class="sq"></span>資源連結　盤點框架</div>
+  <h2>每一個面向，都盤點「醫療」和「非醫療」兩邊</h2>
+  <div class="bigtbl tbl"><table>
+    <tr><th>面向</th><th>醫療資源（需要診斷、治療）</th><th>非醫療資源（在社區、在生活裡）</th></tr>
+    <tr><td>認知</td><td>記憶門診、神經內科、身心科、失智共同照護中心</td><td>失智社區服務據點、瑞智互助家庭、樂齡學習中心、社區關懷據點認知活動</td></tr>
+    <tr><td>行動</td><td>復健科、骨科、物理治療、職能治療</td><td>巷弄長照站運動班、銀髮健身俱樂部、社區運動據點、輔具資源中心</td></tr>
+    <tr><td>營養</td><td>營養門診、牙科、吞嚥評估</td><td>社區營養推廣中心、共餐據點、送餐服務</td></tr>
+    <tr><td>視力</td><td>眼科、白內障與眼底檢查</td><td>居家照明與環境調整、放大鏡等輔具</td></tr>
+    <tr><td>聽力</td><td>耳鼻喉科、聽力檢查、助聽器評估</td><td>助聽器補助申請、手機即時字幕、溝通技巧衛教</td></tr>
+    <tr><td>憂鬱</td><td>身心科、社區心理衛生中心、安心專線 1925</td><td>志工、社團、宗教與興趣團體、關懷訪視</td></tr>
+    <tr><td>用藥／社會照護</td><td>藥師用藥整合、社區藥局</td><td>長照 2.0（1966）、家庭照顧者支持據點、社福補助</td></tr>
+  </table></div>
+  <p class="src">這是盤點用的框架，各鄉鎮實際有哪些單位、怎麼申請，請以苗栗縣政府與各單位公告為準。</p>
+</section>
+
+<section class="slide" data-title="資源連結 請 AI 整理在地資源">
+  <div class="eyebrow" style="--c:var(--sky)"><span class="sq"></span>資源連結　AI 整理</div>
+  <h2>請 AI 整理在地資源：三句話一定要寫</h2>
+  <div class="cols" style="--n:2">
+    <div class="sidecol" style="justify-content:space-between">
+      <div class="prompt"><div class="lab">提示詞・整理在地資源（Gemini、ChatGPT 都可以）<button class="copy">複製</button></div>幫我上網整理「苗栗縣（○○鄉鎮）」65 歲以上長者可以用的在地資源，分成「醫療」和「非醫療」兩類，對應 ICOPE 六力（認知、行動、營養、視力、聽力、憂鬱）加上用藥與社會照護。
+每一筆列出：單位名稱、提供什麼、適合哪種長輩、電話、地址、費用或補助、來源網址。
+只用政府網站（gov.tw）和單位官方網站。查不到的寫「查無資料」，不要猜。
+最後整理成表格，並列出你沒有查到資料的面向。</div>
+      <div class="note" style="--c:var(--blue)"><b>接著做</b><span>把結果貼進轉介資源表；再請 AI「依這張表，幫（行動力異常、獨居、沒有交通工具）的長輩挑三個最適合的資源，說明理由」。</span></div>
+    </div>
+    <div class="sidecol">
+      <div class="box"><h3 style="color:var(--mag)">1　只用官方網站</h3><p style="font-size:18px">「只用 gov.tw 和單位官網」。不然它會引用過期的新聞和部落格。</p></div>
+      <div class="box"><h3 style="color:var(--blue)">2　每一筆附來源網址</h3><p style="font-size:18px">有網址才能點回去核對。沒有來源的那一筆，就當作沒查到。</p></div>
+      <div class="box"><h3 style="color:var(--amber)">3　查不到就寫查無資料</h3><p style="font-size:18px">「不要猜」這三個字，可以擋掉大部分編出來的電話和地址。</p></div>
+      <div class="note" style="--c:var(--mag)"><b>最後一關</b><span>電話自己撥一次、窗口問清楚，再填上「最後確認日期」。AI 整理的是草稿，核對是我們的工作。</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── 收尾 ───────── -->
+<section class="slide" data-title="整合：收案到資源連結一條線">
+  <div class="eyebrow" style="--c:var(--ink)"><span class="sq"></span>整合</div>
+  <h2>四段接起來，就是一條省力的工作流</h2>
+  <div class="flow">
+    <div style="--c:var(--blue)"><h3>收案</h3><ul><li>評估完口述 1 分鐘</li><li>AI 整理成固定格式</li><li>用代號，不唸個資</li></ul><p class="out">產出：評估紀錄、追蹤清單</p></div>
+    <div style="--c:var(--amber)"><h3>衛教</h3><ul><li>先找現成資料庫</li><li>手冊交給 AI 讀</li><li>參考風格做在地版</li></ul><p class="out">產出：A4 單張，留一格放 QR</p></div>
+    <div style="--c:var(--mag)"><h3>轉介</h3><ul><li>查共用資源表</li><li>用動機式晤談談</li><li>電話做成 QR 貼上</li></ul><p class="out">產出：長輩真的打了那通電話</p></div>
+    <div style="--c:var(--sky)"><h3>資源連結</h3><ul><li>醫療、非醫療都盤點</li><li>AI 整理，附來源</li><li>打電話確認、填日期</li></ul><p class="out">產出：會更新的資源表</p></div>
+  </div>
+  <div class="note" style="--c:var(--mag)"><b>不變的原則</b><span>AI 產出的是草稿。個案資料先去識別化；數字、電話、醫療說法，交出去前由專業人員覆核。</span></div>
+</section>
+
+<section class="slide" data-title="提示詞庫">
+  <div class="eyebrow" style="--c:var(--sky)"><span class="sq"></span>帶回單位</div>
+  <h2>提示詞庫：把（ ）換掉就能用</h2>
+  <div class="cols pgrid six" style="--n:2">
+    <div class="prompt"><div class="lab">轉譯・長者版<button class="copy">複製</button></div>把下面這段（ICOPE 營養篩檢說明）改成長輩聽得懂的三句話：口語、一句一個重點、不要用英文縮寫。醫療重點不能改變。
+（貼上原文）</div>
+    <div class="prompt"><div class="lab">家屬 LINE 回覆<button class="copy">複製</button></div>幫我回覆家屬：（個案A）這次評估（行動能力）異常，建議到（社區運動班）試一次，單張上有電話 QR。語氣親切、100 字以內，不要提到診斷名稱。</div>
+    <div class="prompt"><div class="lab">轉介說明單<button class="copy">複製</button></div>依下面的評估結果，寫一份給（眼科診所）的轉介說明：個案代號、篩檢結果、轉介原因、希望對方回覆的事項。條列、一頁以內。
+（貼上去識別化的結果）</div>
+    <div class="prompt"><div class="lab">動機式晤談・陪我練習<button class="copy">複製</button></div>你扮演一位（78 歲、行動力異常、覺得老了都這樣）的長輩，我是評估人員，要邀請你去社區運動班。請用口語回答，一次一句。對話結束後，指出我哪幾句用了開放式問句、反映、肯定，哪幾句在說服。</div>
+    <div class="prompt"><div class="lab">社區處方箋草稿<button class="copy">複製</button></div>依這張轉介資源表，幫（獨居、聽力異常、很少出門）的長輩擬一份社區處方箋草稿：一項醫療資源、兩項非醫療資源，各寫「做什麼、去哪裡、誰可以陪、怎麼聯絡」。只能用表裡有的單位。</div>
+    <div class="prompt"><div class="lab">先問我再做<button class="copy">複製</button></div>在開始之前，請先問我 5 個你需要知道的問題（對象、目的、限制、格式、長度），等我回答完再做。</div>
+  </div>
+</section>
+
+<section class="slide" data-title="回去的任務">
+  <div class="eyebrow" style="--c:var(--sky)"><span class="sq"></span>回去的任務</div>
+  <h2>兩週內，每項做一次</h2>
+  <div class="cols" style="--n:2">
+    <ul class="check">
+      <li><label><input type="checkbox" id="h1"><span><b>用語音口述一筆評估紀錄</b>，貼給 AI 整理（用代號）</span></label></li>
+      <li><label><input type="checkbox" id="h2"><span><b>從資料庫下載一張衛教單張</b>，實際用在一位長輩身上</span></label></li>
+      <li><label><input type="checkbox" id="h3"><span><b>做一張在地版 A4 衛教單張</b>，請同事幫你挑錯字</span></label></li>
+      <li><label><input type="checkbox" id="h4"><span><b>建立單位的轉介資源表</b>，先填滿 10 筆、每筆打電話確認</span></label></li>
+      <li><label><input type="checkbox" id="h5"><span><b>做 3 個撥電話 QR</b>，貼到最常發的單張上</span></label></li>
+      <li><label><input type="checkbox" id="h6"><span><b>用「先問、再給、再問」做一次衛教</b>，記下長輩說的理由</span></label></li>
+    </ul>
+    <div class="sidecol">
+      <div class="note" style="--c:var(--blue)"><b>卡住了</b><span>截圖貼到 LINE 學員社群，寫「哪一步、出現什麼畫面」。</span></div>
+      <div class="note" style="--c:var(--mag)"><b>記得</b><span>真實個案資料一律先去識別化；AI 產出的內容，交出去前一定自己看過。</span></div>
+      <div class="note" style="--c:var(--lime)"><b>勾選</b><span>打勾會記在這台裝置的瀏覽器裡，下次打開還在。</span></div>
+    </div>
+  </div>
+</section>
