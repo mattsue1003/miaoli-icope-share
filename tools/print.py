@@ -9,7 +9,7 @@ deck = (root / 'deck.html').read_text(encoding='utf8')
 SITE = 'https://mattsue1003.github.io/miaoli-icope-share/'
 
 head = deck[:deck.index('<header class="bar">')]
-SEC = re.compile(r'<section class="slide([^"]*)" data-title="([^"]+)">(.*?)</section>', re.S)
+SEC = re.compile(r'<section class="slide([^"]*)" data-title="([^"]+)"[^>]*>(.*?)</section>', re.S)
 
 # 頁面上只有文字、沒有超連結的網址，列印版補上 QR
 EXTRA = {
@@ -19,10 +19,10 @@ EXTRA = {
  '三不原則與去識別化': [('去識別化工作台', 'https://mattsue1003.github.io/ltc-deid-workbench/')],
  '收案 語音輸入：Typeless': [('Typeless', 'https://www.typeless.com/?via=a98a08')],
  '收案 不用安裝：ChatGPT、Gemini 的麥克風': [('ChatGPT', 'https://chatgpt.com'), ('Gemini', 'https://gemini.google.com')],
- '衛教 Chrome 問問 Gemini 讀手冊': [('WHO ICOPE 手冊', 'https://www.who.int/publications/b/71300')],
+ '官方手冊 Chrome 問問 Gemini 讀 PDF': [('WHO ICOPE 手冊', 'https://www.who.int/publications/b/71300')],
  '衛教 降低 AI 感：先找參考圖': [('Google 圖片搜尋', 'https://images.google.com'), ('健康九九＋ 衛教素材', 'https://health99.hpa.gov.tw/health99/HealthEducation?siteId=1&nodeId=12'), ('Canva 範本', 'https://www.canva.com/templates/')],
  '衛教 參考設計做簡報': [('Gemini', 'https://gemini.google.com'), ('ChatGPT', 'https://chatgpt.com')],
- '衛教 Gemini 筆記本': [('Gemini', 'https://gemini.google.com')],
+ '官方手冊 Gemini 筆記本': [('Gemini', 'https://gemini.google.com')],
  '衛教 ChatGPT 參考風格做衛教單張': [('ChatGPT', 'https://chatgpt.com')],
  '衛教 Canva 魔法圖層改字改圖': [('Canva', 'https://www.canva.com')],
  '衛教 免費版：Gemini 建立圖像': [('健康九九＋ 衛教素材', 'https://health99.hpa.gov.tw/health99/HealthEducation?siteId=1&nodeId=12'), ('Gemini', 'https://gemini.google.com')],
@@ -35,6 +35,7 @@ HAS_QR = {
  'img/qr-mi.svg': 'https://mattsue1003.github.io/motivational-interviewing/',
  'img/qr-handbook.svg': 'https://health99.hpa.gov.tw/health99en/HE/D/12/8715',
  'img/qr-lens.svg': 'https://mattsue1003.github.io/google-lens-guide/',
+ 'img/qr-resdb.svg': 'https://mattsue1003.github.io/miaoli-icope-share/resources.html',
  'img/qr-qrtool.svg': 'https://mattsue1003.github.io/qr-toolbox/',
 }
 

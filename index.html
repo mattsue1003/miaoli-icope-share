@@ -1,7 +1,7 @@
 <!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>[hidden]{display:none!important}img{max-width:100%}</style>
 <title>苗栗 ICOPE × AI</title>
-<meta name="claude:search" content="苗栗縣衛生局 ICOPE 分享交流會的網頁型簡報，共 45 頁。內容分收案、衛教、轉介、資源連結四段，示範語音輸入、AI 製作衛教單張、Gemini 任務建立轉介資源表、動機式晤談與撥電話 QR code，並說明如何把國健署工作手冊交給 AI。白底粗黑字，逐頁翻頁或捲動閱讀，含步驟截圖與可複製的提示詞。">
+<meta name="claude:search" content="苗栗縣衛生局 ICOPE 分享交流會的網頁型簡報，共 48 頁。內容分收案、衛教、轉介、資源連結四段，示範語音輸入、AI 製作衛教單張、Gemini 任務建立轉介資源表、動機式晤談與撥電話 QR code，並說明如何把國健署工作手冊交給 AI。白底粗黑字，逐頁翻頁或捲動閱讀，含步驟截圖與可複製的提示詞。">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@400;600&display=swap">
@@ -394,6 +394,44 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
 }
 @media (min-width:901px){.lens .sidecol>.note{flex:none}.lens .lsteps{flex:1}.lsteps li{font-size:18.5px}.lsteps li b{font-size:24px}.lsteps li::before{width:46px;height:46px;font-size:22px}}
 
+/* 章節標示與目錄分組 */
+#secChip{border:0;background:var(--sec,var(--ink));color:#fff;font-weight:900;font-size:13px;border-radius:999px;padding:4px 12px;margin-left:10px;cursor:pointer;white-space:nowrap;font-family:var(--f-body)}
+#secChip[hidden]{display:none}
+.toc ol{grid-auto-flow:row}.toc li.tsec{grid-column:1/-1;margin-top:14px;font-weight:900;font-size:18px;display:flex;align-items:center;gap:10px}
+.toc li.tsec::before{content:"";width:14px;height:14px;border-radius:3px;background:var(--sec,var(--ink))}
+.toc li.tsec:first-child{margin-top:0}
+/* 資料庫內嵌 */
+.dbwrap{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:16px}
+.dbframe{border:2px solid var(--ink);border-radius:12px;overflow:hidden;background:#fff;min-height:0}
+.dbframe iframe{width:125%;height:125%;border:0;transform:scale(.8);transform-origin:0 0;display:block}
+.dbside{display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:0}
+.dbq img{width:92px!important;height:92px!important}.dbq b{font-size:18px!important}
+.dbhow .list{font-size:15.5px;line-height:1.5;gap:5px}.dbhow h3{margin-bottom:6px}
+.dbcsv{text-decoration:none;color:var(--ink);font-weight:800;font-size:14.5px;flex-wrap:nowrap!important}
+.chartfig{margin:0;flex:1;min-height:0;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.chartfig img{flex:1;min-height:0;width:100%;object-fit:contain;object-position:center;cursor:zoom-in}
+.chartfig figcaption{font-size:12.5px;color:var(--muted);padding:6px 12px;border-top:1px solid var(--line)}
+@media (min-width:901px){.chartpg .lsteps li{font-size:16.5px}.chartpg .lsteps li b{font-size:20px}.chartpg .prompt{font-size:16.5px;line-height:1.65}.chartpg .note span{font-size:15.5px;line-height:1.6}}
+@media (max-width:900px){.dbwrap{grid-template-columns:1fr}.dbframe{height:70vh}.dbframe iframe{width:100%;height:100%;transform:none}}
+
+.coverdl{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.pdfbtn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff!important;text-decoration:none;border-radius:12px;padding:10px 18px 10px 12px;font-weight:900;font-size:18px;line-height:1.25}
+.pdfbtn.alt{background:var(--paper);color:var(--ink)!important;border:2px solid var(--ink)}
+.pdfbtn small{display:block;font-weight:500;font-size:12.5px;opacity:.8}
+.pdfbtn .ext{flex:none}
+@media (min-width:901px){.chartpg .chartfig{flex:1}.chartpg .sidecol>.note{flex:none}}
+
+@media (min-width:901px){
+  .slide>.chartfig{flex:1}.chart3{align-items:stretch}.chart3 .note{display:flex;flex-direction:column;gap:6px;justify-content:center}.chart3 .note b{font-size:18px}.chart3 .note span{font-size:15.5px;line-height:1.6}
+  .chart3 .box{padding:14px 16px}.chart3 .box h3{font-size:18px;margin-bottom:6px}.chart3 .list{font-size:15px;line-height:1.5;gap:5px}.chart3 .prompt{font-size:15.5px;line-height:1.6}
+  .coverdl{flex-wrap:nowrap}.pdfbtn{font-size:16px;padding:8px 14px 8px 10px}.pdfbtn small{font-size:11.5px}
+}
+
+.pdfbtn{white-space:nowrap}.pdfbtn>span:last-child{display:block}
+@media (min-width:901px){.slide>.chart3{flex:none}.coverdl{gap:10px}}
+@media (max-width:900px){.pdfbtn{white-space:normal}}
+@media (min-width:901px){.slide>.cols.chart3{flex:0 0 auto!important}.slide>.chartfig{flex:1 1 0!important}}
+
 </style>
 
 <header class="bar">
@@ -408,7 +446,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
 
 <main class="viewport" id="vp"><div class="stage" id="stage">
 
-<section class="slide cover" data-title="封面">
+<section class="slide cover" data-title="封面" data-sec="開場" style="--sec:var(--amber)">
   <div class="confetti" aria-hidden="true">
     <i style="left:66%;top:7%;width:46px;height:46px;background:var(--blue)"></i>
     <i style="left:80%;top:12%;width:20px;height:20px;background:var(--lime);animation-delay:-2s"></i>
@@ -428,6 +466,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
     <div><small>地點</small><strong>苗栗縣政府衛生局 201 會議室</strong></div>
     <div><small>講師</small><strong>鍾孟修 職能治療師</strong></div>
   </div>
+  <div class="coverdl"><a class="pdfbtn" href="https://mattsue1003.github.io/miaoli-icope-share/%E8%8B%97%E6%A0%97ICOPE%E5%88%86%E4%BA%AB%E4%BA%A4%E6%B5%81%E6%9C%83_%E8%AC%9B%E7%BE%A9_%E9%BB%91%E7%99%BD.pdf" target="_blank" rel="noopener"><span class="ext p">PDF</span><span>下載講義 PDF<small>黑白可列印，連結附 QR code</small></span></a><a class="pdfbtn alt" href="resources.html" target="_blank" rel="noopener"><span class="ext x">查</span><span>轉介資源資料庫<small>苗栗 559 個單位，按了就撥</small></span></a></div>
   </div>
   <div class="coverqrs">
   <a class="coverqr" href="https://icope-leaflets-tw-2026.tedandet.chatgpt.site" target="_blank" rel="noopener"><img src="img/qr-leaflets.svg" alt="ICOPE 衛教單張資料庫 QR code"><span><b>衛教單張資料庫</b>24 份 A4 直接下載</span></a>
@@ -436,7 +475,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="講師介紹">
+<section class="slide" data-title="講師介紹" data-sec="開場" style="--sec:var(--amber)">
   <div class="eyebrow" style="--c:var(--blue)"><span class="sq"></span>講師</div>
   <div class="intro">
     <img class="intro-photo" src="img/speaker.jpg" alt="鍾孟修 職能治療師">
@@ -489,17 +528,17 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="今天的地圖">
+<section class="slide" data-title="今天的地圖" data-sec="開場" style="--sec:var(--amber)">
   <div class="eyebrow" style="--c:var(--amber)"><span class="sq"></span>今天的地圖</div>
   <h2>四個題目，各帶一個馬上能用的做法</h2>
   <p class="lede">兩小時。每一段先講卡在哪裡，再示範工具。點卡片直接跳到那一段。</p>
   <div class="four">
-    <a href="#s10" style="--c:var(--blue)">
+    <a href="#s12" style="--c:var(--blue)">
       <div><div class="k">01　25 分鐘</div><h3>收案</h3></div>
       <p class="q">評估問完了，紀錄還沒打；回到辦公室已經忘了一半。</p>
       <p class="do">語音輸入<small>用講的把紀錄打完，再請 AI 整理成固定格式</small></p>
     </a>
-    <a href="#s16" style="--c:var(--amber)">
+    <a href="#s18" style="--c:var(--amber)">
       <div><div class="k">02　30 分鐘</div><h3>衛教</h3></div>
       <p class="q">手邊的單張不合用，自己做又沒時間、沒美編。</p>
       <p class="do">AI 做衛教單張<small>先找現成資料庫，再參考風格做在地版</small></p>
@@ -509,16 +548,16 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
       <p class="q">不知道轉給誰；長輩說「不用啦」；單張給了，電話沒打。</p>
       <p class="do">資源表＋晤談＋QR<small>Gemini 任務建試算表、動機式晤談、一掃就撥電話</small></p>
     </a>
-    <a href="#s36" style="--c:var(--sky)">
+    <a href="#s37" style="--c:var(--sky)">
       <div><div class="k">04　20 分鐘</div><h3>資源連結</h3></div>
       <p class="q">在地資源散在各科室、各網站，更新也跟不上。</p>
       <p class="do">AI 整理＋社區處方箋<small>醫療、非醫療資源一起盤點，每一筆附來源</small></p>
     </a>
   </div>
-  <p class="muted" style="font-size:15px">開場與觀念 10 分鐘　｜　按 <span class="kbd">→</span> 下一頁、<span class="kbd">↓</span> 下一個步驟、<span class="kbd">T</span> 目錄、<span class="kbd">F</span> 全螢幕，截圖點一下可以放大</p>
+  <p class="muted" style="font-size:15px">開場、觀念與官方手冊 10 分鐘　｜　按 <span class="kbd">→</span> 下一頁、<span class="kbd">↓</span> 下一個步驟、<span class="kbd">T</span> 目錄、<span class="kbd">F</span> 全螢幕，截圖點一下可以放大</p>
 </section>
 
-<section class="slide" data-title="先看成品：AI 做出的 ICOPE 工具">
+<section class="slide" data-title="先看成品：AI 做出的 ICOPE 工具" data-sec="開場" style="--sec:var(--amber)">
   <div class="eyebrow" style="--c:var(--mag)"><span class="sq"></span>精選作品</div>
   <h2>這些 ICOPE 工具，都是用 AI 做的</h2>
   <p class="lede">沒有寫程式背景。用今天會教的方法：講清楚需求 → AI 做 → 自己檢查 → 上架成網址。</p>
@@ -534,7 +573,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="AI 能做什麼、不能信什麼">
+<section class="slide" data-title="AI 能做什麼、不能信什麼" data-sec="開始之前" style="--sec:var(--green)">
   <div class="eyebrow" style="--c:var(--ink)"><span class="sq"></span>觀念</div>
   <h2>把 AI 當成「打草稿很快的實習生」</h2>
   <p class="lede">它很快、很會改寫，但會一本正經地講錯。專業人員是最後簽名的人。</p>
@@ -562,7 +601,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="Gemini、ChatGPT、Claude 怎麼選">
+<section class="slide" data-title="Gemini、ChatGPT、Claude 怎麼選" data-sec="開始之前" style="--sec:var(--green)">
   <div class="eyebrow" style="--c:var(--ink)"><span class="sq"></span>今天會用到的三個 AI</div>
   <h2>Gemini、ChatGPT、Claude：同一件事，挑最順手的那個</h2>
   <div class="ai3">
@@ -577,12 +616,12 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
     <div class="box ai" style="--c:var(--amber)"><div class="ai-h"><h3>Claude</h3><span>claude.ai</span></div>
       <p class="ai-best">最適合：長文、網頁、可分享的成品</p>
       <ul class="bio"><li>長文整理、改寫、寫程式都很穩</li><li>做好的網頁直接在旁邊預覽（Artifact）</li><li>一鍵分享連結，或匯出 HTML 上架</li></ul>
-      <p class="ai3-today"><b>今天做</b>參考設計做網頁型簡報。這份簡報就是用 Claude 做的</p></div>
+      <p class="ai3-today"><b>今天做</b>AI 代理人的知識資料夾。這份簡報就是用 Claude 做的</p></div>
   </div>
   <div class="note" style="--c:var(--mag)"><b>共同規則</b><span>三家都會出錯。上傳前先去識別化；數字、出處、醫療說法，交出去前自己核對。</span></div>
 </section>
 
-<section class="slide" data-title="三不原則與去識別化">
+<section class="slide" data-title="三不原則與去識別化" data-sec="開始之前" style="--sec:var(--green)">
   <div class="eyebrow" style="--c:var(--ink)"><span class="sq"></span>守住界線</div>
   <h2>個案資料交給 AI 之前，先去識別化</h2>
   <div class="stepper" data-stepper>
@@ -603,7 +642,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="官方手冊：國健署 ICOPE 工作手冊">
+<section class="slide" data-title="官方手冊：國健署 ICOPE 工作手冊" data-sec="開始之前" style="--sec:var(--green)">
   <div class="eyebrow" style="--c:var(--green)"><span class="sq"></span>開始之前　官方手冊</div>
   <h2>AI 的答案要有根據：先備好國健署這本工作手冊</h2>
   <div class="cols hbk" style="--n:2">
@@ -631,14 +670,14 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="官方手冊 交給 AI 的三種做法">
+<section class="slide" data-title="官方手冊 交給 AI 的三種做法" data-sec="開始之前" style="--sec:var(--green)">
   <div class="eyebrow" style="--c:var(--green)"><span class="sq"></span>開始之前　官方手冊</div>
   <h2>把手冊交給 AI，有三種做法，從簡單到完整</h2>
   <div class="three hb3">
     <div style="--c:var(--blue)">
       <p class="stuck"><small>做法 1　今天就能用</small>放進「筆記本」</p>
       <div class="fix"><b>Gemini 筆記本、NotebookLM</b>上傳 PDF 就能問，回答會附出處，點一下跳回原文。適合查流程、查切點。</div>
-      <a class="go" href="#s19">看筆記本怎麼用 →</a>
+      <a class="go" href="#s10">看筆記本怎麼用 →</a>
     </div>
     <div style="--c:var(--amber)">
       <p class="stuck"><small>做法 2　每次都照規矩答</small>建一個「專案」</p>
@@ -648,7 +687,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
     <div style="--c:var(--sky)">
       <p class="stuck"><small>做法 3　要它交出檔案</small>桌面資料夾＋說明檔</p>
       <div class="fix"><b>AI 代理人</b>手冊下載到資料夾，放一個說明檔（.md）寫工作規則。代理人每次開工先讀說明檔，再去查手冊。</div>
-      <a class="go" href="#s41">看資料夾怎麼擺 →</a>
+      <a class="go" href="#s44">看資料夾怎麼擺 →</a>
     </div>
   </div>
   <div class="cols hb3b" style="--n:2;flex:none">
@@ -657,7 +696,45 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="收案：把打字的時間還給長輩">
+<section class="slide" data-title="官方手冊 Gemini 筆記本" data-sec="開始之前" style="--sec:var(--green)">
+  <div class="eyebrow" style="--c:var(--blue)"><span class="sq"></span>官方手冊　做法 1：筆記本</div>
+  <h2>Gemini 筆記本：把手冊放進去，之後每次都根據它回答</h2>
+  <div class="stepper" data-stepper>
+    <ol class="steps">
+      <li data-img="img/nb01_sidebar.jpg" data-cap="Gemini 左側欄：筆記本 → 新增筆記本"><span class="n">1</span><div><b>左側欄「筆記本」→「新增筆記本」</b><p>左上角打開側欄就看得到。和 NotebookLM 是同一家，現在直接做進 Gemini 裡。</p></div></li>
+      <li data-img="img/nb02_type.jpg" data-cap="選用途：整理思路，或讀書與學習"><span class="n">2</span><div><b>選用途</b><p>「整理思路」：依資料回答與整理；「讀書與學習」：會幫你排讀書計畫、出題。</p></div></li>
+      <li data-img="img/nb03_topic.jpg" data-cap="輸入主題「WHO ICOPE 長者量六力」→ 已建立筆記本"><span class="n">3</span><div><b>輸入主題</b><p>例如「WHO ICOPE 長者量六力」，按箭頭就建立好了。</p></div></li>
+      <li data-img="img/nb05_upload.jpg" data-cap="輸入框「＋」：上傳檔案、加入雲端硬碟檔案"><span class="n">4</span><div><b>「＋」上傳 PDF 當來源</b><p>WHO 手冊、國健署手冊、單位 SOP 都放進來。之後在這本筆記本裡問的問題，都會根據這些來源。</p></div></li>
+      <li data-img="img/nb04_page.jpg" data-cap="筆記本頁：對話紀錄都留在這本，右上角可開 Gemini Notebook 完整版"><span class="n">5</span><div><b>同一主題的對話都留在這本</b><p>下次打開繼續問，不用重新上傳。右上角「Gemini Notebook」可開完整版，做簡報、語音摘要。</p></div></li>
+    </ol>
+    <div style="display:flex;flex-direction:column;gap:12px;min-width:0">
+      <figure class="shot" style="flex:1"><div class="stepbar"></div><div class="frame"><img alt=""></div><figcaption><span class="cap"></span><span class="hint">↓ 下一步</span></figcaption></figure>
+      <div class="prompt"><div class="lab">在筆記本裡問<button class="copy">複製</button></div>只根據這本筆記本的來源回答：做一張表「六力｜篩檢題目｜異常判定｜下一步」，每列標出來源檔名與頁碼；來源沒有的寫「來源未提及」。</div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" data-title="官方手冊 Chrome 問問 Gemini 讀 PDF" data-sec="開始之前" style="--sec:var(--green)">
+  <div class="eyebrow" style="--c:var(--blue)"><span class="sq"></span>官方手冊　不上傳也能問</div>
+  <h2>WHO 手冊 168 頁，請 Chrome 幫你讀</h2>
+  <div class="stepper" data-stepper>
+    <ol class="steps">
+      <li data-img="img/cv_13_who.jpg" data-cap="WHO ICOPE 第二版：who.int/publications/b/71300"><span class="n">1</span><div><b>打開 WHO ICOPE 官方頁</b><p>按 Download PDF，用 Chrome 直接開啟（不必存檔）。資料來源是官方原文，AI 的回答才有根據。</p></div></li>
+      <li data-img="img/cv_12_chrome_gemini.jpg" data-cap="Chrome 右上角「問問 Gemini」：讀網頁、PDF、YouTube"><span class="n">2</span><div><b>按右上角「問問 Gemini」</b><p>Chrome 更新到最新版、登入 Google 帳號後，網址列右側會出現按鈕，右邊打開側邊欄。</p></div></li>
+      <li data-img="img/cv_14_icope_pdf_side.jpg" data-cap="左邊是 PDF，右邊直接問「重點整理」"><span class="n">3</span><div><b>問「這一份」的內容</b><p>貼上下方提示詞。它讀的是你正在看的這份 PDF，回答會附頁碼，點開核對。</p></div></li>
+      <li data-img="img/cv_17_yt_gemini.jpg" data-cap="YouTube 影片也能直接問，回答附時間碼"><span class="n">4</span><div><b>YouTube 衛教影片也一樣</b><p>打開影片（例：Lancet 失智照護），問「重點整理，附時間碼」。只看重點片段，備課快很多。</p></div></li>
+    </ol>
+    <div style="display:flex;flex-direction:column;gap:12px;min-width:0">
+      <figure class="shot" style="flex:1"><div class="stepbar"></div><div class="frame"><img alt=""></div><figcaption><span class="cap"></span><span class="hint">↓ 下一步</span></figcaption></figure>
+      <div class="prompt"><div class="lab">提示詞・讀手冊<button class="copy">複製</button></div>請只根據這份文件回答：
+1. 用 10 點整理 ICOPE 的核心流程，每點標出頁碼
+2. 做一張表：六力｜篩檢題目｜異常判定｜下一步評估或轉介
+文件沒有提到的，請寫「文件未提及」。</div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" data-title="收案：把打字的時間還給長輩" data-sec="01 收案" style="--sec:var(--blue)">
   <div class="eyebrow" style="--c:var(--blue)"><span class="sq"></span>01　收案</div>
   <h2>收案技巧：把打字的時間，還給長輩</h2>
   <p class="lede">評估的品質來自你看著長輩、聽他說話的那幾分鐘。紀錄這件事，用講的。</p>
@@ -685,7 +762,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="收案 語音輸入：Typeless">
+<section class="slide" data-title="收案 語音輸入：Typeless" data-sec="01 收案" style="--sec:var(--blue)">
   <div class="eyebrow" style="--c:var(--blue)"><span class="sq"></span>收案　用說的</div>
   <h2>評估完，用講的把紀錄打完</h2>
   <div class="stepper" data-stepper>
@@ -708,7 +785,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="收案 不用安裝：ChatGPT、Gemini 的麥克風">
+<section class="slide" data-title="收案 不用安裝：ChatGPT、Gemini 的麥克風" data-sec="01 收案" style="--sec:var(--blue)">
   <div class="eyebrow" style="--c:var(--blue)"><span class="sq"></span>收案　用說的：不用安裝</div>
   <h2>沒有 Typeless？ChatGPT、Gemini 的麥克風就能語音轉文字</h2>
   <div class="stepper" data-stepper>
@@ -726,7 +803,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="收案 語音轉文字設定成繁體中文">
+<section class="slide" data-title="收案 語音轉文字設定成繁體中文" data-sec="01 收案" style="--sec:var(--blue)">
   <div class="eyebrow" style="--c:var(--blue)"><span class="sq"></span>收案　避免出現簡體字</div>
   <h2>語音轉出來是簡體字？這樣設定成繁體中文</h2>
   <div class="stepper" data-stepper>
@@ -745,7 +822,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="收案 幫重聽長輩：手機即時字幕">
+<section class="slide" data-title="收案 幫重聽長輩：手機即時字幕" data-sec="01 收案" style="--sec:var(--blue)">
   <div class="eyebrow" style="--c:var(--blue)"><span class="sq"></span>收案　延伸：幫重聽長輩「看見」對話</div>
   <h2>iPhone「即時字幕」、Android「即時轉錄」：說的話馬上變大字</h2>
   <div class="stepper" data-stepper>
@@ -764,7 +841,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="收案 口述之後的四個提示詞">
+<section class="slide" data-title="收案 口述之後的四個提示詞" data-sec="01 收案" style="--sec:var(--blue)">
   <div class="eyebrow" style="--c:var(--blue)"><span class="sq"></span>收案　口述之後</div>
   <h2>講完之後，貼上這四個提示詞</h2>
   <div class="cols pgrid" style="--n:2">
@@ -779,7 +856,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="衛教：先找現成的，再用 AI 做在地版">
+<section class="slide" data-title="衛教：先找現成的，再用 AI 做在地版" data-sec="02 衛教" style="--sec:var(--amber)">
   <div class="eyebrow" style="--c:var(--amber)"><span class="sq"></span>02　衛教</div>
   <h2>衛教單張：先找現成的，不夠再請 AI 做在地版</h2>
   <p class="lede">國健署已經有很多素材。AI 最適合做的是「把它變成我們這個鄉鎮、這位長輩看得懂的版本」。</p>
@@ -787,12 +864,12 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
     <div style="--c:var(--amber)">
       <p class="stuck"><small>STEP 1</small>先找現成的</p>
       <div class="fix"><b>資料庫直接下載</b>ICOPE 衛教單張資料庫 24 份 A4、健康九九＋、國健署長者量六力專區</div>
-      <a class="go" href="#s17">看資料庫怎麼用 →</a>
+      <a class="go" href="#s19">看資料庫怎麼用 →</a>
     </div>
     <div style="--c:var(--blue)">
       <p class="stuck"><small>STEP 2</small>內容要有根據</p>
       <div class="fix"><b>把手冊交給 AI 讀</b>上傳國健署或 WHO 手冊，規定「只能根據這份文件回答，標出頁碼」</div>
-      <a class="go" href="#s18">看怎麼讀手冊 →</a>
+      <a class="go" href="#s9">前面教過：手冊交給 AI →</a>
     </div>
     <div style="--c:var(--mag)">
       <p class="stuck"><small>STEP 3</small>做成在地版單張</p>
@@ -802,7 +879,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="衛教 ICOPE 衛教單張資料庫">
+<section class="slide" data-title="衛教 ICOPE 衛教單張資料庫" data-sec="02 衛教" style="--sec:var(--amber)">
   <div class="eyebrow" style="--c:var(--amber)"><span class="sq"></span>衛教　現成資源</div>
   <h2>ICOPE 衛教單張資料庫：24 份 A4，搜尋就能下載</h2>
   <div class="stepper" data-stepper>
@@ -821,45 +898,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="衛教 Chrome 問問 Gemini 讀手冊">
-  <div class="eyebrow" style="--c:var(--blue)"><span class="sq"></span>衛教　讀資料</div>
-  <h2>WHO 手冊 168 頁，請 Chrome 幫你讀</h2>
-  <div class="stepper" data-stepper>
-    <ol class="steps">
-      <li data-img="img/cv_13_who.jpg" data-cap="WHO ICOPE 第二版：who.int/publications/b/71300"><span class="n">1</span><div><b>打開 WHO ICOPE 官方頁</b><p>按 Download PDF，用 Chrome 直接開啟（不必存檔）。資料來源是官方原文，AI 的回答才有根據。</p></div></li>
-      <li data-img="img/cv_12_chrome_gemini.jpg" data-cap="Chrome 右上角「問問 Gemini」：讀網頁、PDF、YouTube"><span class="n">2</span><div><b>按右上角「問問 Gemini」</b><p>Chrome 更新到最新版、登入 Google 帳號後，網址列右側會出現按鈕，右邊打開側邊欄。</p></div></li>
-      <li data-img="img/cv_14_icope_pdf_side.jpg" data-cap="左邊是 PDF，右邊直接問「重點整理」"><span class="n">3</span><div><b>問「這一份」的內容</b><p>貼上下方提示詞。它讀的是你正在看的這份 PDF，回答會附頁碼，點開核對。</p></div></li>
-      <li data-img="img/cv_17_yt_gemini.jpg" data-cap="YouTube 影片也能直接問，回答附時間碼"><span class="n">4</span><div><b>YouTube 衛教影片也一樣</b><p>打開影片（例：Lancet 失智照護），問「重點整理，附時間碼」。只看重點片段，備課快很多。</p></div></li>
-    </ol>
-    <div style="display:flex;flex-direction:column;gap:12px;min-width:0">
-      <figure class="shot" style="flex:1"><div class="stepbar"></div><div class="frame"><img alt=""></div><figcaption><span class="cap"></span><span class="hint">↓ 下一步</span></figcaption></figure>
-      <div class="prompt"><div class="lab">提示詞・讀手冊<button class="copy">複製</button></div>請只根據這份文件回答：
-1. 用 10 點整理 ICOPE 的核心流程，每點標出頁碼
-2. 做一張表：六力｜篩檢題目｜異常判定｜下一步評估或轉介
-文件沒有提到的，請寫「文件未提及」。</div>
-    </div>
-  </div>
-</section>
-
-<section class="slide" data-title="衛教 Gemini 筆記本">
-  <div class="eyebrow" style="--c:var(--blue)"><span class="sq"></span>衛教　也可以用 Gemini 筆記本</div>
-  <h2>Gemini 筆記本：把手冊放進去，之後每次都根據它回答</h2>
-  <div class="stepper" data-stepper>
-    <ol class="steps">
-      <li data-img="img/nb01_sidebar.jpg" data-cap="Gemini 左側欄：筆記本 → 新增筆記本"><span class="n">1</span><div><b>左側欄「筆記本」→「新增筆記本」</b><p>左上角打開側欄就看得到。和 NotebookLM 是同一家，現在直接做進 Gemini 裡。</p></div></li>
-      <li data-img="img/nb02_type.jpg" data-cap="選用途：整理思路，或讀書與學習"><span class="n">2</span><div><b>選用途</b><p>「整理思路」：依資料回答與整理；「讀書與學習」：會幫你排讀書計畫、出題。</p></div></li>
-      <li data-img="img/nb03_topic.jpg" data-cap="輸入主題「WHO ICOPE 長者量六力」→ 已建立筆記本"><span class="n">3</span><div><b>輸入主題</b><p>例如「WHO ICOPE 長者量六力」，按箭頭就建立好了。</p></div></li>
-      <li data-img="img/nb05_upload.jpg" data-cap="輸入框「＋」：上傳檔案、加入雲端硬碟檔案"><span class="n">4</span><div><b>「＋」上傳 PDF 當來源</b><p>WHO 手冊、國健署手冊、單位 SOP 都放進來。之後在這本筆記本裡問的問題，都會根據這些來源。</p></div></li>
-      <li data-img="img/nb04_page.jpg" data-cap="筆記本頁：對話紀錄都留在這本，右上角可開 Gemini Notebook 完整版"><span class="n">5</span><div><b>同一主題的對話都留在這本</b><p>下次打開繼續問，不用重新上傳。右上角「Gemini Notebook」可開完整版，做簡報、語音摘要。</p></div></li>
-    </ol>
-    <div style="display:flex;flex-direction:column;gap:12px;min-width:0">
-      <figure class="shot" style="flex:1"><div class="stepbar"></div><div class="frame"><img alt=""></div><figcaption><span class="cap"></span><span class="hint">↓ 下一步</span></figcaption></figure>
-      <div class="prompt"><div class="lab">在筆記本裡問<button class="copy">複製</button></div>只根據這本筆記本的來源回答：做一張表「六力｜篩檢題目｜異常判定｜下一步」，每列標出來源檔名與頁碼；來源沒有的寫「來源未提及」。</div>
-    </div>
-  </div>
-</section>
-
-<section class="slide" data-title="衛教 降低 AI 感：先找參考圖">
+<section class="slide" data-title="衛教 降低 AI 感：先找參考圖" data-sec="02 衛教" style="--sec:var(--amber)">
   <div class="eyebrow" style="--c:var(--amber)"><span class="sq"></span>衛教　降低 AI 感</div>
   <h2>不想一眼被看出是 AI 做的？先找一張參考圖</h2>
   <div class="cols" style="--n:2">
@@ -890,7 +929,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="衛教 方法：參考別人的風格">
+<section class="slide" data-title="衛教 方法：參考別人的風格" data-sec="02 衛教" style="--sec:var(--amber)">
   <div class="eyebrow" style="--c:var(--amber)"><span class="sq"></span>今天做圖、做網頁的共同方法</div>
   <h2>先找一個你喜歡的設計，丟給 AI 參考</h2>
   <p class="lede">不用自己想配色和版面。找一個好看的網站或海報，截圖給 AI，說清楚「參考什麼、不要什麼、換成我的內容」。</p>
@@ -904,7 +943,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="衛教 ChatGPT 參考風格做衛教單張">
+<section class="slide" data-title="衛教 ChatGPT 參考風格做衛教單張" data-sec="02 衛教" style="--sec:var(--amber)">
   <div class="eyebrow" style="--c:var(--amber)"><span class="sq"></span>衛教　做衛教圖：ChatGPT</div>
   <h2>拿一張喜歡的衛教海報當參考，做出同風格的 ICOPE 海報</h2>
   <div class="stepper" data-stepper>
@@ -922,7 +961,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="衛教 Canva 魔法圖層改字改圖">
+<section class="slide" data-title="衛教 Canva 魔法圖層改字改圖" data-sec="02 衛教" style="--sec:var(--amber)">
   <div class="eyebrow" style="--c:var(--amber)"><span class="sq"></span>衛教　Canva 魔法圖層</div>
   <h2>AI 圖上的字改不了？Canva「魔法圖層」拆開來改</h2>
   <div class="stepper" data-stepper>
@@ -941,7 +980,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="衛教 免費版：Gemini 建立圖像">
+<section class="slide" data-title="衛教 免費版：Gemini 建立圖像" data-sec="02 衛教" style="--sec:var(--amber)">
   <div class="eyebrow" style="--c:var(--amber)"><span class="sq"></span>衛教　免費替代：Gemini</div>
   <h2>沒有付費帳號？Gemini 免費也做得到</h2>
   <div class="stepper" data-stepper>
@@ -960,7 +999,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="衛教 參考設計做簡報">
+<section class="slide" data-title="衛教 參考設計做簡報" data-sec="02 衛教" style="--sec:var(--amber)">
   <div class="eyebrow" style="--c:var(--amber)"><span class="sq"></span>衛教　參考設計做簡報</div>
   <h2>把別人的網頁設計丟進去，生出你的網頁型簡報</h2>
   <div class="stepper" data-stepper>
@@ -971,7 +1010,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
       <li data-img="img/x02_cover.jpg" data-cap="實際產出（11/11 實測）：白底粗黑字、彩色方塊、頁碼進度條、右下懸浮按鈕"><span class="n">4</span><div><b>約 2 分鐘，看預覽</b><p>按右上「全螢幕」，用左右鍵翻頁。參考網站的感覺都在，內容是你的。</p></div></li>
       <li data-img="img/x03_stats.jpg" data-cap="第 2 頁：照著參考的數字統計列排版"><span class="n">5</span><div><b>每一頁照參考的版型排</b><p>參考圖的「數字統計列」被直接用在第 2 頁。</p></div></li>
       <li data-img="img/x04_cards.jpg" data-cap="注意：五次起立坐下寫「≥14 秒」是 WHO 版本；國健署手冊以 12 秒為切點"><span class="n">6</span><div><b>內容一定要核對</b><p>這頁寫 14 秒，是 WHO 的切點；台灣國健署手冊用 12 秒。AI 不會主動告訴你用了哪一版，請以國健署最新手冊為準。</p></div></li>
-      <li data-img="img/c02_toolbar.jpg" data-cap="上方工具列：程式碼／匯出／分享。匯出 HTML 後到實作⑦上架"><span class="n">7</span><div><b>匯出、上架</b><p>「匯出」下載 HTML，或切到「程式碼」複製，再放上 GitHub Pages 變成網址。今天這份簡報就是這樣做出來的。</p></div></li>
+      <li data-img="img/c02_toolbar.jpg" data-cap="上方工具列：程式碼／匯出／分享。匯出 HTML 後放上 GitHub Pages"><span class="n">7</span><div><b>匯出、上架</b><p>「匯出」下載 HTML，或切到「程式碼」複製，再放上 GitHub Pages 變成網址。今天這份簡報就是這樣做出來的。</p></div></li>
     </ol>
     <div style="display:flex;flex-direction:column;gap:12px;min-width:0">
       <figure class="shot" style="flex:1"><div class="stepbar"></div><div class="frame"><img alt=""></div><figcaption><span class="cap"></span><span class="hint">↓ 下一步</span></figcaption></figure>
@@ -980,7 +1019,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="衛教 單張交出去前的檢查">
+<section class="slide" data-title="衛教 單張交出去前的檢查" data-sec="02 衛教" style="--sec:var(--amber)">
   <div class="eyebrow" style="--c:var(--amber)"><span class="sq"></span>衛教　覆核</div>
   <h2>AI 做的單張，交到長輩手上前先過這六關</h2>
   <div class="cols" style="--n:2">
@@ -1000,7 +1039,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="轉介：三個卡點，三個做法">
+<section class="slide" data-title="轉介：三個卡點，三個做法" data-sec="03 轉介" style="--sec:var(--mag)">
   <div class="eyebrow" style="--c:var(--mag)"><span class="sq"></span>03　轉介</div>
   <h2>轉介卡住的三個地方，各有一個做法</h2>
   <p class="lede">轉介單開出去只是開始。長輩真的走到那個單位，才算轉介成功。</p>
@@ -1013,17 +1052,17 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
     <div style="--c:var(--mag)">
       <p class="stuck"><small>卡點 2</small>長輩說「老了都這樣，不用啦」</p>
       <div class="fix"><b>動機式晤談</b>不說服、不嚇他，讓長輩自己說出想改變的理由</div>
-      <a class="go" href="#s31">看對話示範 →</a>
+      <a class="go" href="#s32">看對話示範 →</a>
     </div>
     <div style="--c:var(--amber)">
       <p class="stuck"><small>卡點 3</small>單張帶回家，電話一直沒打</p>
       <div class="fix"><b>QR code 一掃就撥號</b>把轉介單位電話做成 QR，長輩或家屬用相機一掃就撥出去</div>
-      <a class="go" href="#s32">看怎麼做 QR →</a>
+      <a class="go" href="#s33">看怎麼做 QR →</a>
     </div>
   </div>
 </section>
 
-<section class="slide" data-title="轉介 Gemini 任務建立轉介資源表">
+<section class="slide" data-title="轉介 Gemini 任務建立轉介資源表" data-sec="03 轉介" style="--sec:var(--mag)">
   <div class="eyebrow" style="--c:var(--mag)"><span class="sq"></span>轉介　資源表</div>
   <h2>用 Gemini「任務」，建一張全單位共用的轉介資源表</h2>
   <div class="stepper" data-stepper>
@@ -1045,7 +1084,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="轉介 苗栗在地資源示範表">
+<section class="slide" data-title="轉介 苗栗在地資源示範表" data-sec="03 轉介" style="--sec:var(--mag)">
   <div class="eyebrow" style="--c:var(--mag)"><span class="sq"></span>轉介　示範</div>
   <h2>示範：AI 查出來的苗栗在地資源表</h2>
   
@@ -1063,7 +1102,29 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   <p class="src"><b>上台前請再核對：</b>部分電話出自 114 年的資源清冊，分機可能已異動。來源：<a href="https://www.mlshb.gov.tw/nc/article?id=f56924fa-8387-4fa6-a53f-58d34b33875c" target="_blank" rel="noopener">衛生局 ICOPE 社區長者可用相關資源</a>、<a href="https://www.mlshb.gov.tw/nc/article?id=ba48b78a-c450-4a1a-96d9-1f5085cee49b" target="_blank" rel="noopener">115 年長者內在能力檢測推動計畫</a>、<a href="https://longcare.miaoli.gov.tw/cp.aspx?n=2277" target="_blank" rel="noopener">失智症照護服務單位一覽表</a>、<a href="https://assist.miaoli.gov.tw/introduction" target="_blank" rel="noopener">輔具資源中心</a>、<a href="https://www.mlshb.gov.tw/nc/article?id=2d3c4f0e-a6fb-4973-9195-5cac147a1bb3" target="_blank" rel="noopener">社區心理衛生中心</a></p>
 </section>
 
-<section class="slide" data-title="轉介 動機式晤談實務指南">
+<section class="slide" data-title="轉介 苗栗轉介資源資料庫" data-sec="03 轉介" style="--sec:var(--mag)">
+  <div class="eyebrow" style="--c:var(--mag)"><span class="sq"></span>轉介　資源資料庫</div>
+  <h2>試算表再往前一步：做成查得到、按了就撥的資料庫</h2>
+  <div class="dbwrap">
+    <div class="dbframe"><iframe src="resources.html?embed=1" title="苗栗 ICOPE 轉介資源資料庫" loading="lazy"></iframe></div>
+    <div class="dbside">
+      <a class="hbqr dbq" href="resources.html" target="_blank" rel="noopener"><img src="img/qr-resdb.svg" alt="轉介資源資料庫 QR code"><span><b>手機掃描開啟</b>559 個單位<em>或點這裡開新分頁</em></span></a>
+      <div class="box dbhow">
+        <h3 style="color:var(--blue)">現場操作</h3>
+        <ol class="list">
+          <li>點面向：例如「聽力」</li>
+          <li>選鄉鎮：長輩住哪裡</li>
+          <li>按電話直接撥；按「QR」放大給長輩掃</li>
+          <li>QR 可以切成「掃了存通訊錄」</li>
+        </ol>
+      </div>
+      <div class="note" style="--c:var(--mag)"><b>資料來源</b><span>衛生局 114 年各面向資源清冊，八份 PDF 合併成一份。轉介前先去電確認。</span></div>
+      <a class="dl dl-row dbcsv" href="files/苗栗ICOPE轉介資源_114年清冊.csv" download><span class="ext x">CSV</span>下載整份資料，貼進自己的試算表</a>
+    </div>
+  </div>
+</section>
+
+<section class="slide" data-title="轉介 動機式晤談實務指南" data-sec="03 轉介" style="--sec:var(--mag)">
   <div class="eyebrow" style="--c:var(--mag)"><span class="sq"></span>轉介　動機式晤談</div>
   <h2>動機式晤談：讓長輩自己說出想改變的理由</h2>
   <div class="stepper" data-stepper>
@@ -1082,7 +1143,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="轉介 動機式晤談：長輩說「不用啦」">
+<section class="slide" data-title="轉介 動機式晤談：長輩說「不用啦」" data-sec="03 轉介" style="--sec:var(--mag)">
   <div class="eyebrow" style="--c:var(--mag)"><span class="sq"></span>轉介　對話示範</div>
   <h2>行動力異常，阿嬤說「老了都這樣，不用啦」</h2>
   <div class="talks">
@@ -1107,7 +1168,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="轉介 QR 工具箱：一掃就撥電話">
+<section class="slide" data-title="轉介 QR 工具箱：一掃就撥電話" data-sec="03 轉介" style="--sec:var(--mag)">
   <div class="eyebrow" style="--c:var(--mag)"><span class="sq"></span>轉介　QR 工具箱</div>
   <h2>把轉介電話做成 QR：長輩一掃就撥出去</h2>
   <div class="stepper" data-stepper>
@@ -1128,7 +1189,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="轉介 轉介電話 QR 牆">
+<section class="slide" data-title="轉介 轉介電話 QR 牆" data-sec="03 轉介" style="--sec:var(--mag)">
   <div class="eyebrow" style="--c:var(--mag)"><span class="sq"></span>轉介　掃了就撥</div>
   <h2>常用轉介單位做成 QR 牆：長輩和家屬掃了就撥</h2>
   <div class="qrwall">
@@ -1147,7 +1208,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="轉介 QR 存通訊錄：追蹤電話不被當詐騙">
+<section class="slide" data-title="轉介 QR 存通訊錄：追蹤電話不被當詐騙" data-sec="03 轉介" style="--sec:var(--mag)">
   <div class="eyebrow" style="--c:var(--mag)"><span class="sq"></span>轉介　追蹤電話接得通</div>
   <h2>評估當天掃一下存通訊錄，之後追蹤電話不會被當成詐騙</h2>
   <div class="stepper" data-stepper>
@@ -1168,7 +1229,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="轉介 教長輩掃 QR：Google 智慧鏡頭">
+<section class="slide" data-title="轉介 教長輩掃 QR：Google 智慧鏡頭" data-sec="03 轉介" style="--sec:var(--mag)">
   <div class="eyebrow" style="--c:var(--mag)"><span class="sq"></span>轉介　教長輩掃描</div>
   <h2>QR 做好了，還要教長輩怎麼掃：用 Google 智慧鏡頭</h2>
   <div class="cols lens" style="--n:2">
@@ -1202,7 +1263,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="資源連結：社區處方箋">
+<section class="slide" data-title="資源連結：社區處方箋" data-sec="04 資源連結" style="--sec:var(--sky)">
   <div class="eyebrow" style="--c:var(--sky)"><span class="sq"></span>04　資源連結</div>
   <h2>社區處方箋：開給長輩的，不只有醫療</h2>
   <p class="lede">評估出異常之後，除了轉給醫院，還要把長輩接到社區裡的運動、共餐、學習與人際連結。</p>
@@ -1230,7 +1291,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="資源連結 六力對應的醫療與非醫療資源">
+<section class="slide" data-title="資源連結 六力對應的醫療與非醫療資源" data-sec="04 資源連結" style="--sec:var(--sky)">
   <div class="eyebrow" style="--c:var(--sky)"><span class="sq"></span>資源連結　盤點框架</div>
   <h2>每一個面向，都盤點「醫療」和「非醫療」兩邊</h2>
   <div class="bigtbl tbl"><table>
@@ -1240,13 +1301,13 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
     <tr><td>營養</td><td>營養門診、牙科、吞嚥評估</td><td>社區營養推廣中心、共餐據點、送餐服務</td></tr>
     <tr><td>視力</td><td>眼科、白內障與眼底檢查</td><td>居家照明與環境調整、放大鏡等輔具</td></tr>
     <tr><td>聽力</td><td>耳鼻喉科、聽力檢查、助聽器評估</td><td>助聽器補助申請、手機即時字幕、溝通技巧衛教</td></tr>
-    <tr><td>憂鬱</td><td>身心科、社區心理衛生中心、安心專線 1925</td><td>志工、社團、宗教與興趣團體、關懷訪視</td></tr>
+    <tr><td>憂鬱</td><td>身心科、精神科門診</td><td>社區心理衛生中心（免費心理諮商）、安心專線 1925、社團與興趣團體、關懷訪視</td></tr>
     <tr><td>用藥／社會照護</td><td>藥師用藥整合、社區藥局</td><td>長照 2.0（1966）、家庭照顧者支持據點、社福補助</td></tr>
   </table></div>
   <p class="src">這是盤點用的框架，各鄉鎮實際有哪些單位、怎麼申請，請以苗栗縣政府與各單位公告為準。</p>
 </section>
 
-<section class="slide" data-title="資源連結 請 AI 整理在地資源">
+<section class="slide" data-title="資源連結 請 AI 整理在地資源" data-sec="04 資源連結" style="--sec:var(--sky)">
   <div class="eyebrow" style="--c:var(--sky)"><span class="sq"></span>資源連結　AI 整理</div>
   <h2>請 AI 整理在地資源：三句話一定要寫</h2>
   <div class="cols" style="--n:2">
@@ -1266,7 +1327,45 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="資源連結 AI 代理人：四家怎麼選">
+<section class="slide" data-title="資源連結 用圖表盤點在地資源" data-sec="04 資源連結" style="--sec:var(--sky)">
+  <div class="eyebrow" style="--c:var(--sky)"><span class="sq"></span>資源連結　圖表</div>
+  <h2>資源表畫成圖表，一眼看出哪裡多、哪裡缺</h2>
+  <figure class="chartfig"><img src="img/db_charts.jpg" alt="苗栗縣各鄉鎮與各面向的轉介資源單位數長條圖"><figcaption>資料庫網頁上的圖表：藍色是醫療，橘色是非醫療。資料：衛生局 114 年資源清冊，559 個單位</figcaption></figure>
+  <div class="cols chart3" style="--n:3;flex:none">
+    <div class="note" style="--c:var(--sky)"><b>這張圖讀得出什麼</b><span>視力只有 16 個單位，集中在 7 個鄉鎮。清冊上的營養資源 48 個全是醫療院所。苗栗市 130 個單位，泰安鄉 4 個。缺口就是社區處方箋要補的地方。</span></div>
+    <div class="box"><h3 style="color:var(--blue)">Google 試算表做圖表，三步</h3>
+      <ol class="list"><li><b>先算數量</b>：「插入」→「資料透視表」，列放鄉鎮，值放單位名稱計數</li><li><b>插入圖表</b>：選算好的兩欄 →「插入」→「圖表」→ 長條圖</li><li><b>改到看得懂</b>：標題寫結論，由大到小排，一張圖只比一件事</li></ol></div>
+    <div class="prompt"><div class="lab">提示詞・不會選圖表時問 AI<button class="copy">複製</button></div>這是我的轉介資源表（上傳 CSV）。我想讓主管一眼看出哪個鄉鎮、哪個面向的資源最少。請建議用哪種圖表、欄位怎麼擺，並給我 Google 試算表的操作步驟。</div>
+  </div>
+</section>
+
+<section class="slide" data-title="資源連結 試算表與圖表連動，加上 AI" data-sec="04 資源連結" style="--sec:var(--sky)">
+  <div class="eyebrow" style="--c:var(--sky)"><span class="sq"></span>資源連結　連動與 AI</div>
+  <h2>資料改一次，圖表、簡報、網頁跟著更新</h2>
+  <div class="three hb3">
+    <div style="--c:var(--blue)">
+      <p class="stuck"><small>連動 1　試算表裡</small>圖表跟著資料變</p>
+      <div class="fix"><b>改一格，圖就變</b>新增一個據點、改一支電話，資料透視表和圖表會重新計算。資料範圍記得包含新增的列。</div>
+      <span class="go">一份表，全單位共用</span>
+    </div>
+    <div style="--c:var(--amber)">
+      <p class="stuck"><small>連動 2　簡報與文件</small>貼過去還連著</p>
+      <div class="fix"><b>Google 簡報「插入 → 圖表 → 從試算表」</b>保留「連結至試算表」。之後資料有變，圖表右上角會出現「更新」，按一下就好。</div>
+      <span class="go">月報不用每次重新截圖</span>
+    </div>
+    <div style="--c:var(--mag)">
+      <p class="stuck"><small>連動 3　網頁</small>資料庫讀你的表</p>
+      <div class="fix"><b>「檔案 → 共用 → 發布到網路」選 CSV</b>把網址接在資料庫網址後面（?csv=網址），網頁就改讀你的試算表。表裡不能有個資。</div>
+      <a class="go" href="#s30">回到資料庫網頁 →</a>
+    </div>
+  </div>
+  <div class="cols hb3b" style="--n:2;flex:none">
+    <div class="note" style="--c:var(--sky)"><b>試算表裡的 AI</b><span>有 Gemini 功能的帳號，試算表右上角可以打開 Gemini：請它建資料透視表、建議圖表、寫公式；=AI() 函式可以逐列幫你分類。沒有的話，下載 CSV 丟給 ChatGPT 或 Gemini 一樣能做。功能依帳號方案而定。</span></div>
+    <div class="prompt"><div class="lab">提示詞・在試算表的 Gemini 裡問<button class="copy">複製</button></div>用這張表建立資料透視表，統計每個鄉鎮「醫療」和「非醫療」各有幾個單位，再插入堆疊長條圖，標題寫「各鄉鎮轉介資源數」。</div>
+  </div>
+</section>
+
+<section class="slide" data-title="資源連結 AI 代理人：四家怎麼選" data-sec="04 資源連結" style="--sec:var(--sky)">
   <div class="eyebrow" style="--c:var(--sky)"><span class="sq"></span>資源連結　AI 代理人</div>
   <h2>對話是「你問它答」，代理人是「交代完，它自己做完」</h2>
   <p class="lede">代理人會自己規劃步驟、開網頁、讀檔案、建檔案，做完交成果給你檢查。四家各有一個。</p>
@@ -1295,7 +1394,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   <p class="src">各家名稱、方案與免費額度常調整，請以官網為準。公務電腦能不能安裝桌面 App，先問資訊單位。</p>
 </section>
 
-<section class="slide" data-title="資源連結 什麼情況交給 AI 代理人">
+<section class="slide" data-title="資源連結 什麼情況交給 AI 代理人" data-sec="04 資源連結" style="--sec:var(--sky)">
   <div class="eyebrow" style="--c:var(--sky)"><span class="sq"></span>資源連結　使用時機</div>
   <h2>ICOPE 工作裡，什麼情況交給代理人比較順</h2>
   <div class="bigtbl tbl agt"><table>
@@ -1312,7 +1411,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="資源連結 知識資料夾：手冊加說明檔">
+<section class="slide" data-title="資源連結 知識資料夾：手冊加說明檔" data-sec="04 資源連結" style="--sec:var(--sky)">
   <div class="eyebrow" style="--c:var(--sky)"><span class="sq"></span>資源連結　AI 代理人的知識資料夾</div>
   <h2>桌面開一個資料夾：手冊放進去，再放一個說明檔</h2>
   <div class="cols" style="--n:2">
@@ -1336,7 +1435,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="整合：收案到資源連結一條線">
+<section class="slide" data-title="整合：收案到資源連結一條線" data-sec="收尾" style="--sec:var(--ink)">
   <div class="eyebrow" style="--c:var(--ink)"><span class="sq"></span>整合</div>
   <h2>四段接起來，就是一條省力的工作流</h2>
   <div class="flow">
@@ -1348,7 +1447,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   <div class="note" style="--c:var(--mag)"><b>不變的原則</b><span>AI 產出的是草稿。個案資料先去識別化；數字、電話、醫療說法，交出去前由專業人員覆核。</span></div>
 </section>
 
-<section class="slide" data-title="提示詞庫">
+<section class="slide" data-title="提示詞庫" data-sec="收尾" style="--sec:var(--ink)">
   <div class="eyebrow" style="--c:var(--sky)"><span class="sq"></span>帶回單位</div>
   <h2>提示詞庫：把（ ）換掉就能用</h2>
   <div class="cols pgrid six" style="--n:2">
@@ -1363,7 +1462,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide" data-title="回去的任務">
+<section class="slide" data-title="回去的任務" data-sec="收尾" style="--sec:var(--ink)">
   <div class="eyebrow" style="--c:var(--sky)"><span class="sq"></span>回去的任務</div>
   <h2>兩週內，每項做一次</h2>
   <div class="cols" style="--n:2">
@@ -1383,7 +1482,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
-<section class="slide cover" data-title="謝謝聆聽">
+<section class="slide cover" data-title="謝謝聆聽" data-sec="收尾" style="--sec:var(--ink)">
   <div class="confetti" aria-hidden="true">
     <i style="left:6%;top:10%;width:30px;height:30px;background:var(--mag)"></i>
     <i style="left:38%;top:12%;width:22px;height:22px;background:var(--lime);animation-delay:-2s"></i>
@@ -1428,7 +1527,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   slides.forEach((s,i)=>s.id='s'+(i+1));
   // TOC
   const tl=document.getElementById('tocList');
-  slides.forEach((s,i)=>{const li=document.createElement('li');li.innerHTML=`<a href="#s${i+1}"><i>${i+1}</i><span>${s.dataset.title||''}</span></a>`;tl.appendChild(li)});
+  let _sec='';slides.forEach((s,i)=>{if(s.dataset.sec!==_sec){_sec=s.dataset.sec;const h=document.createElement('li');h.className='tsec';h.style.setProperty('--sec',s.style.getPropertyValue('--sec'));h.textContent=_sec;tl.appendChild(h)}const li=document.createElement('li');const t=(s.dataset.title||'').replace(/^(收案|衛教|轉介|資源連結|官方手冊)[ ：]/,'');li.innerHTML=`<a href="#s${i+1}"><i>${i+1}</i><span>${t}</span></a>`;tl.appendChild(li)});
   const toc=document.getElementById('toc');
   function toggleToc(v){toc.classList.toggle('on',v??!toc.classList.contains('on'));}
   document.getElementById('btnToc').onclick=()=>toggleToc();
@@ -1497,6 +1596,14 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   applyMode();fromHash();show(cur,false);
   if(scroll&&cur>0)requestAnimationFrame(()=>slides[cur].scrollIntoView());
 })();
+</script>
+<script>
+(function(){var bar=document.querySelector('header.bar .brand')||document.querySelector('header.bar');if(!bar)return;
+var chip=document.createElement('button');chip.id='secChip';chip.type='button';chip.title='打開目錄';bar.parentNode.insertBefore(chip,bar.nextSibling);
+chip.onclick=function(){var b=document.getElementById('btnToc');if(b)b.click()};
+function up(){var s=document.querySelector('.slide.on');if(document.body.classList.contains('scroll')||!s){chip.hidden=true;return}chip.hidden=false;chip.textContent=s.dataset.sec||'';chip.style.setProperty('--sec',s.style.getPropertyValue('--sec'))}
+new MutationObserver(up).observe(document.getElementById('stage'),{subtree:true,attributes:true,attributeFilter:['class']});
+new MutationObserver(up).observe(document.body,{attributes:true,attributeFilter:['class']});up()})();
 </script>
 
 </html>

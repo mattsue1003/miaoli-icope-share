@@ -136,3 +136,41 @@
   .qrwall+.cols .note span{font-size:15.5px;line-height:1.6}
 }
 @media (min-width:901px){.lens .sidecol>.note{flex:none}.lens .lsteps{flex:1}.lsteps li{font-size:18.5px}.lsteps li b{font-size:24px}.lsteps li::before{width:46px;height:46px;font-size:22px}}
+
+/* 章節標示與目錄分組 */
+#secChip{border:0;background:var(--sec,var(--ink));color:#fff;font-weight:900;font-size:13px;border-radius:999px;padding:4px 12px;margin-left:10px;cursor:pointer;white-space:nowrap;font-family:var(--f-body)}
+#secChip[hidden]{display:none}
+.toc ol{grid-auto-flow:row}.toc li.tsec{grid-column:1/-1;margin-top:14px;font-weight:900;font-size:18px;display:flex;align-items:center;gap:10px}
+.toc li.tsec::before{content:"";width:14px;height:14px;border-radius:3px;background:var(--sec,var(--ink))}
+.toc li.tsec:first-child{margin-top:0}
+/* 資料庫內嵌 */
+.dbwrap{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:16px}
+.dbframe{border:2px solid var(--ink);border-radius:12px;overflow:hidden;background:#fff;min-height:0}
+.dbframe iframe{width:125%;height:125%;border:0;transform:scale(.8);transform-origin:0 0;display:block}
+.dbside{display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:0}
+.dbq img{width:92px!important;height:92px!important}.dbq b{font-size:18px!important}
+.dbhow .list{font-size:15.5px;line-height:1.5;gap:5px}.dbhow h3{margin-bottom:6px}
+.dbcsv{text-decoration:none;color:var(--ink);font-weight:800;font-size:14.5px;flex-wrap:nowrap!important}
+.chartfig{margin:0;flex:1;min-height:0;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.chartfig img{flex:1;min-height:0;width:100%;object-fit:contain;object-position:center;cursor:zoom-in}
+.chartfig figcaption{font-size:12.5px;color:var(--muted);padding:6px 12px;border-top:1px solid var(--line)}
+@media (min-width:901px){.chartpg .lsteps li{font-size:16.5px}.chartpg .lsteps li b{font-size:20px}.chartpg .prompt{font-size:16.5px;line-height:1.65}.chartpg .note span{font-size:15.5px;line-height:1.6}}
+@media (max-width:900px){.dbwrap{grid-template-columns:1fr}.dbframe{height:70vh}.dbframe iframe{width:100%;height:100%;transform:none}}
+
+.coverdl{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.pdfbtn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff!important;text-decoration:none;border-radius:12px;padding:10px 18px 10px 12px;font-weight:900;font-size:18px;line-height:1.25}
+.pdfbtn.alt{background:var(--paper);color:var(--ink)!important;border:2px solid var(--ink)}
+.pdfbtn small{display:block;font-weight:500;font-size:12.5px;opacity:.8}
+.pdfbtn .ext{flex:none}
+@media (min-width:901px){.chartpg .chartfig{flex:1}.chartpg .sidecol>.note{flex:none}}
+
+@media (min-width:901px){
+  .slide>.chartfig{flex:1}.chart3{align-items:stretch}.chart3 .note{display:flex;flex-direction:column;gap:6px;justify-content:center}.chart3 .note b{font-size:18px}.chart3 .note span{font-size:15.5px;line-height:1.6}
+  .chart3 .box{padding:14px 16px}.chart3 .box h3{font-size:18px;margin-bottom:6px}.chart3 .list{font-size:15px;line-height:1.5;gap:5px}.chart3 .prompt{font-size:15.5px;line-height:1.6}
+  .coverdl{flex-wrap:nowrap}.pdfbtn{font-size:16px;padding:8px 14px 8px 10px}.pdfbtn small{font-size:11.5px}
+}
+
+.pdfbtn{white-space:nowrap}.pdfbtn>span:last-child{display:block}
+@media (min-width:901px){.slide>.chart3{flex:none}.coverdl{gap:10px}}
+@media (max-width:900px){.pdfbtn{white-space:normal}}
+@media (min-width:901px){.slide>.cols.chart3{flex:0 0 auto!important}.slide>.chartfig{flex:1 1 0!important}}
