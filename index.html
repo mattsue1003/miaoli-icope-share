@@ -1,7 +1,7 @@
 <!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>[hidden]{display:none!important}img{max-width:100%}</style>
 <title>苗栗 ICOPE × AI</title>
-<meta name="claude:search" content="苗栗縣衛生局 ICOPE 分享交流會的網頁型簡報，共 42 頁。內容分收案、衛教、轉介、資源連結四段，示範語音輸入、AI 製作衛教單張、Gemini 任務建立轉介資源表、動機式晤談與撥電話 QR code，並說明如何把國健署工作手冊交給 AI。白底粗黑字，逐頁翻頁或捲動閱讀，含步驟截圖與可複製的提示詞。">
+<meta name="claude:search" content="苗栗縣衛生局 ICOPE 分享交流會的網頁型簡報，共 45 頁。內容分收案、衛教、轉介、資源連結四段，示範語音輸入、AI 製作衛教單張、Gemini 任務建立轉介資源表、動機式晤談與撥電話 QR code，並說明如何把國健署工作手冊交給 AI。白底粗黑字，逐頁翻頁或捲動閱讀，含步驟截圖與可複製的提示詞。">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@400;600&display=swap">
@@ -361,6 +361,39 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   .hbk .sidecol{min-height:0}.kbp .prompt:first-child{flex:none}.kbp .prompt{font-size:19px}
 }
 
+/* 智慧鏡頭 */
+.lsteps{display:flex;flex-direction:column;gap:12px}
+.lsteps h3{display:flex;align-items:center;gap:10px}.lsteps h3 img{width:34px;height:34px;border-radius:8px}
+.lsteps ol{flex:1;margin:0;padding:0;list-style:none;counter-reset:l;display:flex;flex-direction:column;justify-content:space-around;gap:10px}
+.lsteps li{counter-increment:l;position:relative;padding-left:58px;font-size:17.5px;line-height:1.55;color:var(--muted)}
+.lsteps li::before{content:counter(l);position:absolute;left:0;top:2px;width:42px;height:42px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-family:var(--f-display);font-weight:900;font-size:20px}
+.lsteps li b{display:block;font-size:22px;color:var(--ink);line-height:1.35}
+.lensfig{margin:0;position:relative;flex:1;min-height:120px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.lensfig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lensfig figcaption{position:absolute;right:8px;bottom:6px;font-size:11.5px;background:rgba(255,255,255,.85);padding:1px 8px;border-radius:999px;color:var(--muted)}
+.ltips .list{font-size:17px;line-height:1.5;gap:6px}
+.lq{flex-wrap:nowrap!important;text-decoration:none;color:var(--ink)}.lq img{width:84px;height:84px;flex:none;background:#fff}
+.lq span{font-size:14px;color:var(--muted);line-height:1.45;font-weight:500}.lq span b{display:block;font-size:16.5px;color:var(--ink)}
+@media (max-width:900px){.lensfig{aspect-ratio:16/9;flex:none}}
+
+/* QR 牆 */
+.qrwall{flex:1;min-height:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:12px}
+.qrwall>div{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:12px;align-content:center;align-items:start;border:1px solid var(--line);border-radius:12px;background:var(--paper);padding:12px 14px;min-height:0}
+.qrwall img{grid-row:1/4;width:124px;height:124px;background:#fff;align-self:center}
+.qrwall .chip{justify-self:start;margin-bottom:4px}
+.qrwall b{font-size:18px;line-height:1.3}
+.qrwall em{font-style:normal;font-family:var(--f-display);font-weight:900;font-size:21px;line-height:1.3}
+.qrwall small{grid-column:2;font-size:13px;color:var(--muted);line-height:1.4}
+.qrwall>div{grid-template-rows:auto auto auto auto}.qrwall img{grid-row:1/5}
+@media (max-width:900px){.qrwall{grid-template-columns:1fr 1fr;grid-template-rows:none}.qrwall>div{grid-template-columns:1fr;justify-items:center;text-align:center}.qrwall img{grid-row:auto}.qrwall small{grid-column:1}}
+
+@media (min-width:901px){
+  .qrwall>div{padding:10px 10px 10px 12px;column-gap:10px}.qrwall img{width:104px;height:104px}
+  .qrwall b{font-size:16.5px}.qrwall em{font-size:17.5px;white-space:nowrap;letter-spacing:-.01em}.qrwall small{font-size:12.5px}
+  .qrwall+.cols .note span{font-size:15.5px;line-height:1.6}
+}
+@media (min-width:901px){.lens .sidecol>.note{flex:none}.lens .lsteps{flex:1}.lsteps li{font-size:18.5px}.lsteps li b{font-size:24px}.lsteps li::before{width:46px;height:46px;font-size:22px}}
+
 </style>
 
 <header class="bar">
@@ -476,7 +509,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
       <p class="q">不知道轉給誰；長輩說「不用啦」；單張給了，電話沒打。</p>
       <p class="do">資源表＋晤談＋QR<small>Gemini 任務建試算表、動機式晤談、一掃就撥電話</small></p>
     </a>
-    <a href="#s33" style="--c:var(--sky)">
+    <a href="#s36" style="--c:var(--sky)">
       <div><div class="k">04　20 分鐘</div><h3>資源連結</h3></div>
       <p class="q">在地資源散在各科室、各網站，更新也跟不上。</p>
       <p class="do">AI 整理＋社區處方箋<small>醫療、非醫療資源一起盤點，每一筆附來源</small></p>
@@ -615,7 +648,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
     <div style="--c:var(--sky)">
       <p class="stuck"><small>做法 3　要它交出檔案</small>桌面資料夾＋說明檔</p>
       <div class="fix"><b>AI 代理人</b>手冊下載到資料夾，放一個說明檔（.md）寫工作規則。代理人每次開工先讀說明檔，再去查手冊。</div>
-      <a class="go" href="#s38">看資料夾怎麼擺 →</a>
+      <a class="go" href="#s41">看資料夾怎麼擺 →</a>
     </div>
   </div>
   <div class="cols hb3b" style="--n:2;flex:none">
@@ -1090,6 +1123,80 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
       <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px">
         <div class="dl dl-row"><img src="img/qr-qrtool.svg" alt="QR 工具箱 QR code" style="width:84px;height:84px;background:#fff"><b>QR 工具箱</b><a href="https://mattsue1003.github.io/qr-toolbox/" target="_blank" rel="noopener">開啟網站 ↗</a></div>
         <div class="dl dl-row" style="border:2px solid var(--ink)"><img src="img/qr-tel1966.svg" alt="撥打 1966 長照專線的 QR code" style="width:84px;height:84px;background:#fff"><b>現場試掃</b><span style="font-size:14px;color:var(--muted)">1966 長照專線<br>掃了會跳出撥號畫面</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" data-title="轉介 轉介電話 QR 牆">
+  <div class="eyebrow" style="--c:var(--mag)"><span class="sq"></span>轉介　掃了就撥</div>
+  <h2>常用轉介單位做成 QR 牆：長輩和家屬掃了就撥</h2>
+  <div class="qrwall">
+    <div><img src="img/qt-1966.svg" alt="撥打 長照專線 1966 的 QR code"><span class="chip" style="--c:var(--mag)">社會照護</span><b>長照專線</b><em>1966</em><small>長照 2.0 申請與評估</small></div>
+    <div><img src="img/qt-1925.svg" alt="撥打 安心專線 1925 的 QR code"><span class="chip" style="--c:var(--mag)">憂鬱</span><b>安心專線</b><em>1925</em><small>24 小時心理支持</small></div>
+    <div><img src="img/qt-037558540.svg" alt="撥打 社區營養推廣中心 037-558540 的 QR code"><span class="chip" style="--c:var(--mag)">營養</span><b>社區營養推廣中心</b><em>037-558540</em><small>衛生局　預約營養諮詢</small></div>
+    <div><img src="img/qt-037558902.svg" alt="撥打 社區心理衛生中心 037-558902 的 QR code"><span class="chip" style="--c:var(--mag)">憂鬱</span><b>社區心理衛生中心</b><em>037-558902</em><small>免費心理諮商</small></div>
+    <div><img src="img/qt-037268462.svg" alt="撥打 輔具資源中心 北區 037-268462 的 QR code"><span class="chip" style="--c:var(--mag)">行動、聽力</span><b>輔具資源中心 北區</b><em>037-268462</em><small>苗栗市　評估、租借、維修</small></div>
+    <div><img src="img/qt-037752642.svg" alt="撥打 輔具資源中心 南區 037-752642 的 QR code"><span class="chip" style="--c:var(--mag)">行動、聽力</span><b>輔具資源中心 南區</b><em>037-752642</em><small>通霄鎮　評估、租借、維修</small></div>
+    <div><img src="img/qt-037357125.svg" alt="撥打 失智共照中心 大千 037-357125 的 QR code"><span class="chip" style="--c:var(--mag)">認知</span><b>失智共照中心 大千</b><em>037-357125</em><small>分機 72025，QR 已帶分機</small></div>
+    <div><img src="img/qt-037676811.svg" alt="撥打 失智共照中心 為恭 037-676811 的 QR code"><span class="chip" style="--c:var(--mag)">認知</span><b>失智共照中心 為恭</b><em>037-676811</em><small>分機 83013，QR 已帶分機</small></div>
+  </div>
+  <div class="cols" style="--n:2;flex:none">
+    <div class="note" style="--c:var(--blue)"><b>分機也能一掃就撥</b><span>手機撥號鍵盤長按「＊」會出現逗號，代表暫停。號碼後面加逗號和分機（037-357125,72025）再做成 QR，掃了會先撥總機、停一下、自動按分機。QR 工具箱的電話欄直接填「分機 72025」也可以。</span></div>
+    <div class="note" style="--c:var(--mag)"><b>印之前先核對、先試撥</b><span>電話出自衛生局 114 年資源清冊與各單位網頁，請對過最新公告。總機語音較長時分機可能按得太早，多加一個逗號就多停一下。印成 A4 貼在評估桌，圈出長輩要打的那一格。</span></div>
+  </div>
+</section>
+
+<section class="slide" data-title="轉介 QR 存通訊錄：追蹤電話不被當詐騙">
+  <div class="eyebrow" style="--c:var(--mag)"><span class="sq"></span>轉介　追蹤電話接得通</div>
+  <h2>評估當天掃一下存通訊錄，之後追蹤電話不會被當成詐騙</h2>
+  <div class="stepper" data-stepper>
+    <ol class="steps">
+      <li data-img="img/qt05_card_empty.jpg" data-cap="QR 工具箱「通訊錄」：姓名、單位、職稱、公務電話、公務信箱"><span class="n">1</span><div><b>QR 工具箱選「通訊錄」</b><p>姓名那一格填長輩看得懂的名字，例如「衛生所 長者量六力追蹤」。</p></div></li>
+      <li data-img="img/qt06_card_done.jpg" data-cap="按「產生 QR code」。示範資料，電話為虛構"><span class="n">2</span><div><b>填公務電話，產生 QR</b><p>填之後真的會用來撥出的那一支。不填私人手機。</p></div></li>
+      <li data-img="img/qt06_card_done.jpg" data-cap="印在評估結果單、衛教單張上，或按「放大給對方掃」"><span class="n">3</span><div><b>評估當天請長輩掃，按「儲存」</b><p>手機會跳出聯絡人卡片，存進通訊錄。家屬的手機也一起存。</p></div></li>
+      <li data-img="img/hb_flow.jpg" data-cap="國健署工作手冊流程四：評估完成後 30 至 60 天，電訪追蹤照護計畫執行情形"><span class="n">4</span><div><b>30 到 60 天後電訪追蹤</b><p>來電顯示的是單位名稱，長輩認得，願意接。</p></div></li>
+      <li data-img="img/qt06_card_done.jpg" data-cap="存的號碼要和實際撥出顯示的號碼相同，先用自己的手機測一次"><span class="n">5</span><div><b>當面再講一句</b><p>「我們只用這支電話打給您，不會請您匯款、操作提款機。」</p></div></li>
+    </ol>
+    <div class="sidecol">
+      <figure class="shot" style="flex:1"><div class="stepbar"></div><div class="frame"><img alt=""></div><figcaption><span class="cap"></span><span class="hint">↓ 下一步</span></figcaption></figure>
+      <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px">
+        <div class="dl dl-row"><img src="img/qr-qrtool.svg" alt="QR 工具箱 QR code" style="width:84px;height:84px;background:#fff"><b>QR 工具箱</b><a href="https://mattsue1003.github.io/qr-toolbox/" target="_blank" rel="noopener">開啟網站 ↗</a></div>
+        <div class="dl dl-row" style="border:2px solid var(--ink)"><img src="img/qr-vcard1966.svg" alt="把長照專線 1966 存進通訊錄的 QR code" style="width:116px;height:116px;background:#fff"><b>現場試掃</b><span style="font-size:14px;color:var(--muted)">長照專線 1966<br>掃了會跳出聯絡人卡片</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" data-title="轉介 教長輩掃 QR：Google 智慧鏡頭">
+  <div class="eyebrow" style="--c:var(--mag)"><span class="sq"></span>轉介　教長輩掃描</div>
+  <h2>QR 做好了，還要教長輩怎麼掃：用 Google 智慧鏡頭</h2>
+  <div class="cols lens" style="--n:2">
+    <div class="sidecol" style="justify-content:space-between">
+      <div class="box fill lsteps">
+        <h3 style="color:var(--blue)"><img src="img/app_google.png" alt="">三個步驟，iPhone 和 Android 一樣</h3>
+        <ol>
+          <li><b>打開 Google App</b>找彩色的「G」。沒有的話，現場幫他下載或更新。</li>
+          <li><b>點搜尋列右邊的彩色相機</b>這就是智慧鏡頭。第一次會問能不能用相機，按「允許」。</li>
+          <li><b>對準 QR code，點跳出來的連結</b>電話 QR 會跳出撥號畫面，再按一下就撥出去。</li>
+        </ol>
+      </div>
+      <div class="note" style="--c:var(--blue)"><b>為什麼教智慧鏡頭</b><span>兩種手機教法相同，不用分廠牌。學會以後，藥袋小字可以選起來唸、看不懂的單張可以拍下來查，是同一個入口。</span></div>
+    </div>
+    <div class="sidecol" style="justify-content:space-between">
+      <figure class="lensfig"><img src="img/lens_qrscan.jpg" alt="長輩用手機掃描 QR code 的示意插畫"><figcaption>示意插畫（AI 生成）</figcaption></figure>
+      <div class="box ltips">
+        <h3 style="color:var(--mag)">現場這樣教</h3>
+        <ul class="list">
+          <li>手機讓長輩自己拿、自己點，你只用手指比位置</li>
+          <li>離 QR 一個手掌遠，等畫面清楚；反光就換個角度</li>
+          <li>先看跳出來的網址或電話對不對，再點</li>
+          <li>當場陪他掃第一次，回家才會再用</li>
+        </ul>
+      </div>
+      <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px">
+        <a class="dl dl-row lq" href="https://mattsue1003.github.io/google-lens-guide/" target="_blank" rel="noopener"><img src="img/qr-lens.svg" alt="Google 智慧鏡頭長輩大字版教學 QR code"><span><b>長輩大字版教學</b>Google 智慧鏡頭<br>可傳給長輩和家屬</span></a>
+        <div class="dl dl-row lq" style="border:2px solid var(--ink)"><img src="img/qr-tel1966.svg" alt="撥打 1966 長照專線的 QR code"><span><b>現場練習掃</b>1966 長照專線<br>會跳出撥號畫面</span></div>
       </div>
     </div>
   </div>

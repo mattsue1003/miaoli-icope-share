@@ -34,6 +34,7 @@ HAS_QR = {
  'img/qr-leaflets.svg': 'https://icope-leaflets-tw-2026.tedandet.chatgpt.site',
  'img/qr-mi.svg': 'https://mattsue1003.github.io/motivational-interviewing/',
  'img/qr-handbook.svg': 'https://health99.hpa.gov.tw/health99en/HE/D/12/8715',
+ 'img/qr-lens.svg': 'https://mattsue1003.github.io/google-lens-guide/',
  'img/qr-qrtool.svg': 'https://mattsue1003.github.io/qr-toolbox/',
 }
 
