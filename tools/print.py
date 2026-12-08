@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """黑白列印版：deck.html → print.html（每頁一張 A4 橫式，步驟全部展開，連結加上 QR code）。
 接著跑 node tools/pdf.cjs 輸出 PDF。"""
-import re, io, html, pathlib
+import re, io, html, pathlib, os
+COLOR = os.environ.get('COLOR') == '1'
 import qrcode, qrcode.image.svg as S
 
 root = pathlib.Path(__file__).resolve().parent.parent
@@ -148,6 +149,8 @@ addEventListener('load',()=>{document.querySelectorAll('.page .slide').forEach(s
 })});
 </script>
 '''
+if COLOR:
+    CSS = re.sub(r':root\{--bg:#fff;[^}]*\}\n', ':root{--bg:#fff;--grain:none}\n', CSS).replace('img{filter:grayscale(1) contrast(1.05)}\n', '').replace('a{color:#000!important}\n', '')
 out = ('<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">\n'
        + head.replace('</style>', '</style>' + CSS, 1).replace('<title>', '<title>')
        + '\n</head><body>\n' + '\n'.join(pages) + JS + '\n</body></html>')
