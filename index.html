@@ -432,6 +432,8 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
 @media (max-width:900px){.pdfbtn{white-space:normal}}
 @media (min-width:901px){.slide>.cols.chart3{flex:0 0 auto!important}.slide>.chartfig{flex:1 1 0!important}}
 
+.tbl table.nw1 td:first-child,.tbl table.nw1 th{white-space:nowrap}
+
 </style>
 
 <header class="bar">
@@ -538,17 +540,17 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
       <p class="q">評估問完了，紀錄還沒打；回到辦公室已經忘了一半。</p>
       <p class="do">語音輸入<small>用講的把紀錄打完，再請 AI 整理成固定格式</small></p>
     </a>
-    <a href="#s18" style="--c:var(--amber)">
+    <a href="#s20" style="--c:var(--amber)">
       <div><div class="k">02　30 分鐘</div><h3>衛教</h3></div>
       <p class="q">手邊的單張不合用，自己做又沒時間、沒美編。</p>
       <p class="do">AI 做衛教單張<small>先找現成資料庫，再參考風格做在地版</small></p>
     </a>
-    <a href="#s27" style="--c:var(--mag)">
+    <a href="#s29" style="--c:var(--mag)">
       <div><div class="k">03　35 分鐘</div><h3>轉介</h3></div>
       <p class="q">不知道轉給誰；長輩說「不用啦」；單張給了，電話沒打。</p>
       <p class="do">資源表＋晤談＋QR<small>Gemini 任務建試算表、動機式晤談、一掃就撥電話</small></p>
     </a>
-    <a href="#s37" style="--c:var(--sky)">
+    <a href="#s39" style="--c:var(--sky)">
       <div><div class="k">04　20 分鐘</div><h3>資源連結</h3></div>
       <p class="q">在地資源散在各科室、各網站，更新也跟不上。</p>
       <p class="do">AI 整理＋社區處方箋<small>醫療、非醫療資源一起盤點，每一筆附來源</small></p>
@@ -687,7 +689,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
     <div style="--c:var(--sky)">
       <p class="stuck"><small>做法 3　要它交出檔案</small>桌面資料夾＋說明檔</p>
       <div class="fix"><b>AI 代理人</b>手冊下載到資料夾，放一個說明檔（.md）寫工作規則。代理人每次開工先讀說明檔，再去查手冊。</div>
-      <a class="go" href="#s44">看資料夾怎麼擺 →</a>
+      <a class="go" href="#s46">看資料夾怎麼擺 →</a>
     </div>
   </div>
   <div class="cols hb3b" style="--n:2;flex:none">
@@ -856,6 +858,70 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
   </div>
 </section>
 
+<section class="slide" data-title="收案 紀錄上傳：Excel 批次匯入" data-sec="01 收案" style="--sec:var(--blue)">
+  <div class="eyebrow" style="--c:var(--blue)"><span class="sq"></span>收案　紀錄上傳</div>
+  <h2>系統本來就有批次匯入：一列一個人，整場一次傳</h2>
+  <div class="cols" style="--n:2">
+    <div class="box fill">
+      <h3 style="color:var(--blue)">在系統的哪裡</h3>
+      <div class="tbl"><table class="nw1" style="font-size:16px">
+        <tr><th>要找的東西</th><th>位置</th></tr>
+        <tr><td><b>系統</b></td><td><a href="https://hpdcs.hpa.gov.tw" target="_blank" rel="noopener">hpdcs.hpa.gov.tw</a>　新版長者功能評估</td></tr>
+        <tr><td><b>上傳入口</b></td><td>115年度 → 新增ICOPE評估資料 → 批次資料匯入</td></tr>
+        <tr><td><b>格式檔</b></td><td>下載專區 →【115年度計畫專區】→ 譯碼簿&amp;匯入格式</td></tr>
+              </table>
+      <table class="nw1" style="font-size:16px;margin-top:10px">
+        <tr><th>檔名開頭</th><th>內容</th><th>欄數</th></tr>
+        <tr><td><b>ICOPE1</b></td><td>初評（基本資料＋六力）</td><td>35</td></tr>
+        <tr><td><b>REEVAL</b></td><td>複評（AD8、BHT、SPPB、MNA-SF、GDS-15）</td><td>64</td></tr>
+        <tr><td><b>PLAN</b></td><td>個人介入計畫</td><td>39</td></tr>
+        <tr><td><b>FOLLOW</b></td><td>追蹤介入計畫</td><td>6</td></tr>
+        <tr><td><b>REEVAL2</b></td><td>後測</td><td>64</td></tr>
+      </table></div>
+    </div>
+    <div class="box">
+      <h3 style="color:var(--mag)">六條規則，錯一條就傳不上去</h3>
+      <ul class="list" style="font-size:19px;gap:13px;line-height:1.5">
+        <li>欄位不能改、不能刪，資料從<b>第 4 列</b>開始填</li>
+        <li>只填代碼：是 1、否 0；複選用半形逗號 <b>1,2,6</b></li>
+        <li>日期 8 碼 <b>20261209</b>；苗栗縣的縣市代碼是 <b>07</b></li>
+        <li>檔名 <b>ICOPE1_日期_機構代碼_01.xlsx</b>，同檔名不能傳第二次</li>
+        <li>先傳 ICOPE1，才能傳複評、介入計畫、追蹤、後測</li>
+        <li>一個檔只放一間機構；上傳的人要有有效的服務人員資格</li>
+      </ul>
+      <div class="note" style="--c:var(--blue)"><b>傳完看這裡</b><span>上傳紀錄的「失敗筆數」要是 0。有失敗就開 log 檔，它會寫第幾列錯在哪，改完換流水號重傳。</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" data-title="收案 批次上傳：試算表加 AI 口述" data-sec="01 收案" style="--sec:var(--blue)">
+  <div class="eyebrow" style="--c:var(--blue)"><span class="sq"></span>收案　紀錄上傳</div>
+  <h2>格式不能改，那就讓試算表和 AI 照著格式填</h2>
+  <div class="cols" style="--n:2">
+    <div class="box fill">
+      <h3 style="color:var(--blue)">四步驟</h3>
+      <div class="tbl"><table class="nw1" style="font-size:16px">
+        <tr><th>步驟</th><th>做什麼</th></tr>
+        <tr><td><b>1 放上雲端</b></td><td>把官方格式檔上傳到 Google 雲端硬碟，用試算表開啟，整張設成「純文字」</td></tr>
+        <tr><td><b>2 現場填</b></td><td>每評完一位就填一列。自己打，或用 Gemini「任務」用講的</td></tr>
+        <tr><td><b>3 下載核對</b></td><td>下載成 xlsx，把第 4 列以後的值貼回官方原檔，對一次紙本</td></tr>
+        <tr><td><b>4 命名上傳</b></td><td>照規則改檔名，先傳 1 到 2 筆試試，log 沒問題再整批傳</td></tr>
+      </table></div>
+      <div class="note" style="--c:var(--mag)"><b>注意</b><span>先設純文字再填，不然 07 會變成 7、0912… 變成 912…。口述只講代號，姓名和身分證號自己打。</span></div>
+    </div>
+    <div class="prompt" style="font-size:17px;line-height:1.6;display:block"><div class="lab">提示詞・Gemini 任務：口述寫進初評分頁<button class="copy">複製</button></div>你是我的 ICOPE 紀錄助理。我會唸長者功能評估的結果，請把每一位寫成一列，加到我雲端硬碟的試算表「（檔名）」的初評分頁。
+規則：
+1. 前 3 列是官方格式，不要修改、刪除或插入欄位；從第 4 列起接著最後一筆往下寫。
+2. 每格以純文字寫入，只填代碼，不填中文。
+3. 我只講代號，寫在「身分證統一編號」欄；姓名、生日、電話、地址留空。
+4. 評估日期填（20261209）。
+5. 題目照我唸的「是／否」填：是 1、否 0，不要自己判斷正常或異常。起站秒數填整數，做不到填 9999。
+6. 慢性病填代碼，多項用半形逗號（1 高血壓、2 糖尿病、3 高血脂、4 心臟病、5 腦中風、6 腎臟病）。
+7. 我沒講的欄位留空，不要猜；聽不清楚先問我。
+8. 每寫完一列，用一行回報寫了什麼，讓我當場核對。</div>
+  </div>
+</section>
+
 <section class="slide" data-title="衛教：先找現成的，再用 AI 做在地版" data-sec="02 衛教" style="--sec:var(--amber)">
   <div class="eyebrow" style="--c:var(--amber)"><span class="sq"></span>02　衛教</div>
   <h2>衛教單張：先找現成的，不夠再請 AI 做在地版</h2>
@@ -864,7 +930,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
     <div style="--c:var(--amber)">
       <p class="stuck"><small>STEP 1</small>先找現成的</p>
       <div class="fix"><b>資料庫直接下載</b>ICOPE 衛教單張資料庫 24 份 A4、健康九九＋、國健署長者量六力專區</div>
-      <a class="go" href="#s19">看資料庫怎麼用 →</a>
+      <a class="go" href="#s21">看資料庫怎麼用 →</a>
     </div>
     <div style="--c:var(--blue)">
       <p class="stuck"><small>STEP 2</small>內容要有根據</p>
@@ -874,7 +940,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
     <div style="--c:var(--mag)">
       <p class="stuck"><small>STEP 3</small>做成在地版單張</p>
       <div class="fix"><b>參考風格＋加上在地資訊</b>拿一張喜歡的海報當參考，加上本鄉鎮的據點、電話、QR code</div>
-      <a class="go" href="#s22">看怎麼做單張 →</a>
+      <a class="go" href="#s24">看怎麼做單張 →</a>
     </div>
   </div>
 </section>
@@ -1047,17 +1113,17 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
     <div style="--c:var(--blue)">
       <p class="stuck"><small>卡點 1</small>「這個要轉給誰？電話幾號？」</p>
       <div class="fix"><b>一張共用的轉介資源表</b>用 Gemini「任務」建立 Google 試算表，全單位共用、可以篩選</div>
-      <a class="go" href="#s28">看怎麼建表 →</a>
+      <a class="go" href="#s30">看怎麼建表 →</a>
     </div>
     <div style="--c:var(--mag)">
       <p class="stuck"><small>卡點 2</small>長輩說「老了都這樣，不用啦」</p>
       <div class="fix"><b>動機式晤談</b>不說服、不嚇他，讓長輩自己說出想改變的理由</div>
-      <a class="go" href="#s32">看對話示範 →</a>
+      <a class="go" href="#s34">看對話示範 →</a>
     </div>
     <div style="--c:var(--amber)">
       <p class="stuck"><small>卡點 3</small>單張帶回家，電話一直沒打</p>
       <div class="fix"><b>QR code 一掃就撥號</b>把轉介單位電話做成 QR，長輩或家屬用相機一掃就撥出去</div>
-      <a class="go" href="#s33">看怎麼做 QR →</a>
+      <a class="go" href="#s35">看怎麼做 QR →</a>
     </div>
   </div>
 </section>
@@ -1356,7 +1422,7 @@ td.num{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular
     <div style="--c:var(--mag)">
       <p class="stuck"><small>連動 3　網頁</small>資料庫讀你的表</p>
       <div class="fix"><b>「檔案 → 共用 → 發布到網路」選 CSV</b>把網址接在資料庫網址後面（?csv=網址），網頁就改讀你的試算表。表裡不能有個資。</div>
-      <a class="go" href="#s30">回到資料庫網頁 →</a>
+      <a class="go" href="#s32">回到資料庫網頁 →</a>
     </div>
   </div>
   <div class="cols hb3b" style="--n:2;flex:none">

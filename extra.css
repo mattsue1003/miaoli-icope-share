@@ -174,3 +174,5 @@
 @media (min-width:901px){.slide>.chart3{flex:none}.coverdl{gap:10px}}
 @media (max-width:900px){.pdfbtn{white-space:normal}}
 @media (min-width:901px){.slide>.cols.chart3{flex:0 0 auto!important}.slide>.chartfig{flex:1 1 0!important}}
+
+.tbl table.nw1 td:first-child,.tbl table.nw1 th{white-space:nowrap}
